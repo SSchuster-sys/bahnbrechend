@@ -60,6 +60,7 @@ def parse_arrivals(antwort, eva, stationsname=""):
         herkunft = (info.get("origin") or {}).get("evaNumber")
         ziel = (info.get("destination") or {}).get("evaNumber")
         kategorie = transport.get("category", "")
+        art = "fern" if transport.get("type") in ("HIGH_SPEED_TRAIN", "INTERCITY_TRAIN") else "regional"
         nummer = transport.get("journeyNumber", "")
         ankuenfte.append({
             "stop_id": e.get("journeyId"),
@@ -67,6 +68,7 @@ def parse_arrivals(antwort, eva, stationsname=""):
             "station": namen.get(str(eva)) or stationsname,
             "train": f"{kategorie} {nummer}".strip(),
             "category": kategorie,
+            "type": art,
             "origin": namen.get(herkunft, herkunft or ""),
             "destination": namen.get(ziel, ziel or ""),
             "planned_arr": parse_time(e.get("timeSchedule")),

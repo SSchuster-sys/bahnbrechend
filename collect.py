@@ -42,7 +42,8 @@ def main():
         try:
             neu = gesehen = 0
             for von, bis in FENSTER:
-                antwort = client.arrivals(eva, jetzt + timedelta(minutes=von), jetzt + timedelta(minutes=bis))
+                antwort = client.arrivals(eva, jetzt + timedelta(minutes=von), jetzt + timedelta(minutes=bis),
+                                          regional=station.get("regional", False))
                 if truncated(antwort):
                     print(f"  Hinweis: Antwort für {station['name']} gekürzt", file=sys.stderr)
                 ankuenfte = parse_arrivals(antwort, eva, station["name"])

@@ -1,8 +1,8 @@
-"""Speichert die Halte als CSV-Dateien, eine Datei pro Tag: data/JJJJ-MM/JJJJ-MM-TT.csv
+"""Speichert die Ankünfte als CSV-Dateien, eine Datei pro Tag: data/JJJJ-MM/JJJJ-MM-TT.csv
 
 Warum CSV statt Datenbank? Die Daten liegen direkt im Repository, jede
 Änderung ist in der Versionsgeschichte sichtbar, und man kann sie in Excel
-öffnen. Jeder Halt hat einen eindeutigen Schlüssel (Bahnhof + stop_id).
+öffnen. Jede Ankunft hat einen eindeutigen Schlüssel (Bahnhof + Fahrt-ID).
 Läuft der Sammler zweimal, wird die Zeile aktualisiert statt doppelt
 angelegt (idempotent).
 """
@@ -12,11 +12,11 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 FELDER = [
-    "date", "eva", "station", "stop_id", "train", "category", "origin", "destination",
-    "planned_arr", "planned_dep", "actual_arr", "actual_dep",
-    "arr_delay", "dep_delay", "cancelled", "last_seen",
+    "date", "eva", "station", "stop_id", "train", "category", "type",
+    "origin", "destination", "planned", "actual", "delay", "cancelled", "last_seen",
 ]
 
+FERN = {"ICE", "IC", "EC", "ECE", "RJ", "RJX", "NJ", "EN", "TGV", "FLX", "WB"}
 ISO = "%Y-%m-%dT%H:%M"
 
 
@@ -34,6 +34,17 @@ def day_file(data_dir, tag):
     return Path(data_dir) / tag.strftime("%Y-%m") / f"{tag:%Y-%m-%d}.csv"
 
 
+def _migrieren(zeile):
+    """Ältere Dateien hatten andere Spaltennamen (planned_arr usw.)."""
+    if "planned" not in zeile:
+        zeile["planned"] = zeile.get("planned_arr", "")
+        zeile["actual"] = zeile.get("actual_arr", "")
+        zeile["delay"] = zeile.get("arr_delay", "")
+    if not zeile.get("type"):
+        zeile["type"] = "fern" if zeile.get("category") in FERN else "regional"
+    return {feld: zeile.get(feld, "") for feld in FELDER}
+
+
 def load_days(data_dir, tage):
     """Lädt die Zeilen mehrerer Tage in ein Dictionary {(eva, stop_id): zeile}."""
     zeilen = {}
@@ -43,8 +54,19 @@ def load_days(data_dir, tage):
             continue
         with datei.open(encoding="utf-8", newline="") as f:
             for zeile in csv.DictReader(f):
-                zeilen[(zeile["eva"], zeile["stop_id"])] = zeile
+                zeile = _migrieren(zeile)
+                if zeile["planned"]:
+                    zeilen[(zeile["eva"], zeile["stop_id"])] = zeile
     return zeilen
+
+
+def read_all(data_dir):
+    for datei in sorted(Path(data_dir).glob("*/*.csv")):
+        with datei.open(encoding="utf-8", newline="") as f:
+            for zeile in csv.DictReader(f):
+                zeile = _migrieren(zeile)
+                if zeile["planned"]:
+                    yield zeile
 
 
 def save_days(data_dir, zeilen):
@@ -56,31 +78,19 @@ def save_days(data_dir, zeilen):
         tag = datetime.strptime(tag_text, "%Y-%m-%d")
         datei = day_file(data_dir, tag)
         datei.parent.mkdir(parents=True, exist_ok=True)
-        liste.sort(key=lambda z: (z["planned_arr"] or z["planned_dep"], z["eva"], z["train"]))
+        liste.sort(key=lambda z: (z["planned"], z["eva"], z["train"]))
         with datei.open("w", encoding="utf-8", newline="") as f:
-            writer = csv.DictWriter(f, fieldnames=FELDER)
+            writer = csv.DictWriter(f, fieldnames=FELDER, extrasaction="ignore")
             writer.writeheader()
             writer.writerows(liste)
-
-
-def _minuten(ist, soll):
-    if not soll:
-        return ""
-    ist = ist or soll  # keine Änderung bekannt = pünktlich
-    return str(round((ist - soll).total_seconds() / 60))
-
-
-def _neu_berechnen(zeile):
-    p_ar, p_dp = to_dt(zeile["planned_arr"]), to_dt(zeile["planned_dep"])
-    a_ar, a_dp = to_dt(zeile["actual_arr"]), to_dt(zeile["actual_dep"])
-    zeile["arr_delay"] = _minuten(a_ar, p_ar)
-    zeile["dep_delay"] = _minuten(a_dp, p_dp)
 
 
 def merge_arrivals(zeilen, ankuenfte, jetzt):
     """Nimmt Ankünfte auf oder aktualisiert sie (gleicher Schlüssel = gleiche Zeile)."""
     neu = 0
     for a in ankuenfte:
+        if not a["planned_arr"]:
+            continue
         key = (a["eva"], a["stop_id"])
         zeile = zeilen.get(key)
         if zeile is None:
@@ -88,25 +98,27 @@ def merge_arrivals(zeilen, ankuenfte, jetzt):
             zeile["date"] = f"{a['planned_arr']:%Y-%m-%d}"
             zeilen[key] = zeile
             neu += 1
-        for feld in ("eva", "station", "stop_id", "train", "category", "origin",
-                     "destination", "planned_arr", "actual_arr"):
-            if a[feld] not in (None, "") or not zeile[feld]:
-                zeile[feld] = _fmt(a[feld])
+        for feld, quelle in (("eva", "eva"), ("station", "station"), ("stop_id", "stop_id"),
+                             ("train", "train"), ("category", "category"), ("type", "type"),
+                             ("origin", "origin"), ("destination", "destination"),
+                             ("planned", "planned_arr"), ("actual", "actual_arr")):
+            if a[quelle] not in (None, "") or not zeile[feld]:
+                zeile[feld] = _fmt(a[quelle])
+        soll, ist = to_dt(zeile["planned"]), to_dt(zeile["actual"]) or to_dt(zeile["planned"])
+        zeile["delay"] = str(round((ist - soll).total_seconds() / 60))
         zeile["cancelled"] = "1" if a["cancelled"] else "0"
         zeile["last_seen"] = _fmt(jetzt)
-        _neu_berechnen(zeile)
     return neu
 
 
 def is_final(zeile):
-    """Ein Halt zählt erst, wenn wir ihn nach der (Ist-)Ankunft zuletzt gesehen haben.
+    """Eine Ankunft zählt erst, wenn wir sie nach der (Ist-)Ankunft zuletzt gesehen haben.
 
     Vorher ist die Verspätung nur eine Prognose, die sich noch ändern kann.
     """
     zuletzt = to_dt(zeile["last_seen"])
-    art = "arr" if zeile["planned_arr"] else "dep"
-    soll = to_dt(zeile[f"planned_{art}"])
-    ist = to_dt(zeile[f"actual_{art}"]) or soll
+    soll = to_dt(zeile["planned"])
+    ist = to_dt(zeile["actual"]) or soll
     if not zuletzt or not soll:
         return False
     if zeile["cancelled"] == "1":

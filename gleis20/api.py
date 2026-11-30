@@ -19,8 +19,9 @@ BASE_URL = "https://apis.deutschebahn.com/db-api-marketplace/apis/open-boards/v1
 # Wir sind bewusst viel langsamer: eine Anfrage pro Sekunde.
 PAUSE_SEKUNDEN = 1.0
 
-# Nur Fernverkehr: ICE und IC/EC
+# Produktklassen der API
 FERNVERKEHR = ["HIGH_SPEED_TRAIN", "INTERCITY_TRAIN"]
+REGIONAL = ["INTER_REGIONAL_TRAIN", "REGIONAL_TRAIN", "CITY_TRAIN"]
 
 
 class ApiError(Exception):
@@ -89,7 +90,7 @@ class OpenBoardsClient:
                 raise ApiError(f"Netzwerkfehler bei {pfad}: {fehler.reason}") from fehler
         return None
 
-    def arrivals(self, eva, start, ende):
+    def arrivals(self, eva, start, ende, regional=False):
         """Ankunftstafel eines Bahnhofs für ein Zeitfenster (datetime mit Zeitzone).
 
         Nur genau dieser Bahnhof (boardConfigurations NONE), sonst würde die API
@@ -98,7 +99,7 @@ class OpenBoardsClient:
         return self._post("/arrivals", {
             "stopPlaceOrStation": {"evaNumbers": [str(eva)], "boardConfigurations": ["NONE"]},
             "timeWindow": {"timeStart": start.isoformat(), "timeEnd": ende.isoformat()},
-            "transportTypes": FERNVERKEHR,
+            "transportTypes": FERNVERKEHR + (REGIONAL if regional else []),
             "maxEntriesPerTransportType": 50,
             "maxViaStops": 0,
             "languages": ["deu"],
