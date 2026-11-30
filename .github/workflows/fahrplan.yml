@@ -1,0 +1,46 @@
+name: Fahrplan aktualisieren
+
+# Einmal pro Woche (montags 4:40 UTC) die freien Fahrpläne (Fern- und Regionalverkehr) von gtfs.de holen
+on:
+  schedule:
+    - cron: "40 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  fahrplan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: GTFS-Fahrpläne laden (Fern- und Regionalverkehr)
+        run: |
+          curl -sSfL -A "gleis20 (GitHub Actions)" -o fv_free.zip https://download.gtfs.de/germany/fv_free/latest.zip
+          curl -sSfL -A "gleis20 (GitHub Actions)" -o rv_free.zip https://download.gtfs.de/germany/rv_free/latest.zip
+
+      - name: Fahrplan für die Webseite bauen
+        run: python build_fahrplan.py fv_free.zip rv_free.zip
+
+      - name: Speichern
+        run: |
+          git config user.name "gleis20-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/fahrplan.json
+          if git diff --cached --quiet; then
+            echo "Fahrplan unverändert"
+          else
+            git commit -m "Fahrplan $(date -u +'%Y-%m-%d')"
+            git pull --rebase --quiet
+            git push
+          fi

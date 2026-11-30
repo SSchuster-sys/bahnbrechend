@@ -35,6 +35,7 @@ def ankuenfte(zeilen):
             "eva": z["eva"],
             "station": z["station"],
             "train": z["train"],
+            "category": z.get("category") or z["train"].split(" ")[0],
             "type": z["type"] or "fern",
             "route": f"{z['origin']} → {z['destination']}",
             "planned": to_dt(z["planned"]),
@@ -168,7 +169,26 @@ def build(data_dir, out_dir, recent_days=45, jetzt=None):
     _write_feed(out / "feed.xml", [a for a in alle if a["date"] >= (jetzt - timedelta(days=3)).strftime("%Y-%m-%d")], jetzt)
     grenze_bi = (jetzt - timedelta(days=90)).strftime("%Y-%m-%d")
     _write_csv(out / "ankuenfte.csv", [a for a in alle if a["date"] >= grenze_bi])
+    _write(out / "verspaetungen.json", verspaetungen([a for a in alle if a["date"] >= grenze_bi]))
     return summary
+
+
+def verspaetungen(ankuenfte):
+    """Für die Verbindungssuche: gemessene Verspätungen je Bahnhof und Fahrplan-Platz.
+
+    Ein Platz ist "geplante Ankunft + Zuggattung", z. B. "13:12 ICE". So lassen sich
+    die Messungen mit dem Fahrplan verbinden, auch wenn der Fahrplan nur Linien
+    (ICE 41) statt Zugnummern (ICE 623) kennt. -1 steht für einen Ausfall.
+    """
+    daten = defaultdict(dict)
+    for a in sorted(ankuenfte, key=lambda a: a["planned"]):
+        platz = f"{a['planned']:%H:%M} {a['category']}"
+        eintrag = daten[a["eva"]].setdefault(platz, {"z": a["train"], "d": []})
+        eintrag["z"] = a["train"]
+        eintrag["d"].append(-1 if a["cancelled"] else max(a["delay"], 0))
+    tage = sorted({a["date"] for a in ankuenfte})
+    return {"from": tage[0] if tage else None, "to": tage[-1] if tage else None, "days": len(tage),
+            "stations": dict(daten)}
 
 
 def _write_csv(pfad, ankuenfte):

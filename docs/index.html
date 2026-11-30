@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gleis 20</title>
-  <meta name="description" content="Gleis 20 misst stündlich, wie oft Züge 20 Minuten oder mehr zu spät sind. Ab dann ist die Zugbindung aufgehoben.">
+  <meta name="description" content="Gleis 20 sucht Sparpreis-Verbindungen, deren Zugbindung wahrscheinlich fällt, berechnet aus stündlich gemessenen Verspätungen.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3d4c'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23ffb020'%3E20%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -14,29 +14,41 @@
       <a class="brand" href="./"><span class="brand-mark">20</span><span>Gleis 20</span></a>
       <nav>
         <a href="./" data-nav="home">Start</a>
-        <a href="statistik.html" data-nav="stats">Statistik</a>
-        <a href="ticket.html" data-nav="ticket">Mein Ticket</a>
+        <a href="historie.html" data-nav="historie">Historie</a>
         <a href="info.html" data-nav="info">Info</a>
       </nav>
     </div>
   </header>
 
-  <main class="wrap home">
-    <div class="home-center">
-      <h1 class="logo"><span class="brand-mark xl">20</span> Gleis 20</h1>
-      <p class="tagline">Ab 20 Minuten Verspätung ist bei Sparpreisen die Zugbindung weg. Wie oft passiert das?</p>
-      <div class="hero" id="hero"></div>
-      <label class="pick">Wohin fährst du?
-        <select id="bf" aria-label="Zielbahnhof"><option value="">Zielbahnhof wählen</option></select>
-      </label>
-    </div>
-    <section id="results" class="results" aria-live="polite"></section>
+  <main class="wrap">
+    <section class="finder">
+      <h1>Sparpreis mit Chance auf freie Fahrt</h1>
+      <p class="tagline">Sag uns, wann du wirklich fahren willst. Gleis 20 sucht günstige Verbindungen an den Tagen davor, bei denen die Zugbindung wahrscheinlich fällt.</p>
+      <form id="suche" class="finder-form">
+        <label>Von <select id="von" required></select></label>
+        <button type="button" id="tausch" class="ghost swap" aria-label="Start und Ziel tauschen">⇄</button>
+        <label>Nach <select id="nach" required></select></label>
+        <label>Wann willst du fahren? <input type="date" id="datum" required></label>
+        <button type="submit" class="go">Verbindungen finden</button>
+      </form>
+      <p class="hint" id="abdeckung">Wir messen nur an 20 Bahnhöfen. Die Liste zeigt genau diese.</p>
+    </section>
+
+    <section id="ergebnis" class="ergebnis" aria-live="polite"></section>
+
+    <section class="steps">
+      <div><b>1</b><h3>Reise angeben</h3><p>Start, Ziel und den Tag, an dem du wirklich fahren willst.</p></div>
+      <div><b>2</b><h3>Früheres Ticket wählen</h3><p>Ein günstiger Sparpreis an einem Tag davor, mit hoher Chance auf 20 Minuten Verspätung oder einen geplatzten Umstieg.</p></div>
+      <div><b>3</b><h3>Zugbindung prüfen</h3><p>Im DB Navigator steht „Zugbindung aufgehoben“? Screenshot machen, dann gilt das Ticket auch für deinen Wunschtag.</p></div>
+    </section>
+    <p class="hint center">Keine Garantie: Die Chance ist eine Schätzung aus vergangenen Fahrten. Fällt die Zugbindung nicht, brauchst du für deinen Wunschtag ein eigenes Ticket. Verbindlich ist nur der DB Navigator.</p>
   </main>
   <footer class="foot wrap">
     <span id="stand">Daten werden geladen …</span>
     <button id="theme-toggle" type="button">Hell / Dunkel</button>
   </footer>
   <script src="common.js"></script>
-  <script src="home.js"></script>
+  <script src="chance.js"></script>
+  <script src="suche.js"></script>
 </body>
 </html>
