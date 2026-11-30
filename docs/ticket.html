@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mein Ticket · Gleis 20</title>
+  <meta name="description" content="Gleis 20 misst stündlich, wie oft Züge 20 Minuten oder mehr zu spät sind. Ab dann ist die Zugbindung aufgehoben.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3d4c'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23ffb020'%3E20%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="ticket">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="./"><span class="brand-mark">20</span><span>Gleis 20</span></a>
+      <nav>
+        <a href="./" data-nav="home">Suche</a>
+        <a href="statistik.html" data-nav="stats">Statistik</a>
+        <a href="ticket.html" data-nav="ticket">Mein Ticket</a>
+        <a href="info.html" data-nav="info">Info</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="page-head"><h1>Mein Ticket</h1>
+      <p class="hint">Eintragen, was du gebucht hast. Gleis 20 sagt dir, ob die Zugbindung gefallen ist und was dir zusteht. Bleibt nur in diesem Browser.</p></section>
+    <div class="grid-ticket">
+      <form id="ticket-form" class="card form">
+        <label>Zug<input name="train" required placeholder="ICE 623" autocomplete="off" list="train-suggest"></label>
+        <datalist id="train-suggest"></datalist>
+        <label>Reisetag<input name="date" type="date" required></label>
+        <label>Ziel<select name="eva" id="ticket-eva" required></select></label>
+        <label>Preis in Euro<input name="price" type="number" min="0" step="0.01" required placeholder="29.99"></label>
+        <button type="submit">Prüfen</button>
+      </form>
+      <div id="ticket-list" class="ticket-list"></div>
+    </div>
+    <div class="grid-2">
+      <form class="card form" id="rights-form">
+        <h2>Was steht mir zu?</h2>
+        <label>Ticketpreis in Euro<input name="price" type="number" min="0" step="0.01" value="49.90"></label>
+        <label>Verspätung am Ziel in Minuten<input name="delay" type="range" min="0" max="180" step="5" value="75"></label>
+        <output id="rights-out" class="out"></output>
+      </form>
+      <form class="card form" id="lotto-form">
+        <h2>Ticket-Lotto</h2>
+        <p class="hint">Wie wahrscheinlich ist es, dass von mehreren Sparpreis-Tickets mindestens eins frei wird?</p>
+        <label>Anzahl Tickets<input name="n" type="range" min="1" max="10" step="1" value="2"></label>
+        <label>Chance pro Fahrt<select name="p" id="lotto-p"></select></label>
+        <output id="lotto-out" class="out"></output>
+      </form>
+    </div>
+  </main>
+  <footer class="foot wrap">
+    <span id="stand">Daten werden geladen …</span>
+    <button id="theme-toggle" type="button">Hell / Dunkel</button>
+  </footer>
+  <script src="common.js"></script>
+  <script src="ticket.js"></script>
+</body>
+</html>
