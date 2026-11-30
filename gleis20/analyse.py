@@ -172,14 +172,14 @@ def build(data_dir, out_dir, recent_days=45, jetzt=None):
 def _write_feed(pfad, ankuenfte, jetzt):
     """RSS-Feed der letzten drei Tage. Power Automate liest ihn mit dem kostenlosen RSS-Connector.
 
-    Titel: "Zug | EVA | Datum", damit ein Flow genau eine Ankunft findet.
+    Titel: "Zug | EVA | Datum | Ankunft", damit ein Flow eine Ankunft auch ohne Zugnummer findet.
     Beschreibung: Verspätung, Ausfall und ob die Zugbindung aufgehoben ist.
     """
     from xml.sax.saxutils import escape
     items = []
     for a in sorted(ankuenfte, key=lambda a: a["planned"], reverse=True):
         frei = int(a["cancelled"] or a["delay"] >= ZUGBINDUNG_MINUTEN)
-        schluessel = f"{a['train']} | {a['eva']} | {a['date']}"
+        schluessel = f"{a['train']} | {a['eva']} | {a['date']} | {a['planned']:%H:%M}"
         items.append(
             f"<item><title>{escape(schluessel)}</title><guid isPermaLink=\"false\">{escape(schluessel)}</guid>"
             f"<description>delay={a['delay']};cancelled={int(a['cancelled'])};lifted={frei};station={escape(a['station'])}</description>"

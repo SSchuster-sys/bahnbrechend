@@ -75,7 +75,7 @@ def test_auswertung(tmp_path):
     recent = json.loads((tmp_path / "out" / "recent.json").read_text(encoding="utf-8"))
     assert ["2026-11-29", "ICE 623", EVA, "13:12", 24, 0] in recent["rows"]
     feed = (tmp_path / "out" / "feed.xml").read_text(encoding="utf-8")
-    assert f"<title>ICE 623 | {EVA} | 2026-11-29</title>" in feed
+    assert f"<title>ICE 623 | {EVA} | 2026-11-29 | 13:12</title>" in feed
     assert "delay=24;cancelled=0;lifted=1" in feed
 
 
