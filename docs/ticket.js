@@ -70,6 +70,9 @@ G20.start(function (data) {
 
   var form = $("#ticket-form");
   form.date.value = G20.todayIso();
+  var vor = new URLSearchParams(location.search);
+  if (vor.get("zug")) form.train.value = vor.get("zug");
+  if (vor.get("bf")) form.eva.value = vor.get("bf");
   form.addEventListener("submit", function (ev) {
     ev.preventDefault();
     var l = G20.load(KEY, []);

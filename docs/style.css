@@ -163,3 +163,18 @@ button.small { padding: 5px 10px; font-size: 13px; font-weight: 500; justify-sel
 
 .foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 24px; padding-bottom: 32px; color: var(--muted); font-size: 13px; flex-wrap: wrap; }
 .foot button { background: transparent; color: var(--muted); border: 1px solid var(--line); font-weight: 500; padding: 6px 12px; }
+
+/* Startseite ohne Freitext */
+.hero { display: flex; gap: 16px; align-items: center; justify-content: center; text-align: left; margin: 8px 0 28px; }
+.hero p { margin: 0; max-width: 320px; }
+.pick { display: grid; gap: 8px; font-weight: 650; max-width: 360px; margin: 0 auto; text-align: left; }
+.pick select { font-size: 17px; padding: 12px 14px; border-radius: 12px; }
+.list-head { font-size: 16px; margin: 8px 0 0; }
+.train-list { display: grid; gap: 6px; }
+.train { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
+.train summary { display: flex; gap: 10px; align-items: center; cursor: pointer; list-style: none; }
+.train summary::-webkit-details-marker { display: none; }
+.train .time { font-variant-numeric: tabular-nums; color: var(--muted); width: 44px; }
+.train .from { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.train p { margin: 8px 0 0; font-size: 15px; }
+@media (max-width: 520px) { .hero { flex-direction: column; text-align: center; } }

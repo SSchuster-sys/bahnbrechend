@@ -13,7 +13,7 @@
     <div class="wrap top-inner">
       <a class="brand" href="./"><span class="brand-mark">20</span><span>Gleis 20</span></a>
       <nav>
-        <a href="./" data-nav="home">Suche</a>
+        <a href="./" data-nav="home">Start</a>
         <a href="statistik.html" data-nav="stats">Statistik</a>
         <a href="ticket.html" data-nav="ticket">Mein Ticket</a>
         <a href="info.html" data-nav="info">Info</a>
@@ -24,16 +24,11 @@
   <main class="wrap home">
     <div class="home-center">
       <h1 class="logo"><span class="brand-mark xl">20</span> Gleis 20</h1>
-      <p class="tagline">Wie oft ist dein Zug 20 Minuten zu spät? Ab da ist die Zugbindung weg.</p>
-      <form id="search-form" class="search" role="search">
-        <input id="q" list="suggest" autocomplete="off" placeholder="Zug oder Bahnhof, z. B. Köln" aria-label="Zug oder Bahnhof">
-        <datalist id="suggest"></datalist>
-        <div class="search-buttons">
-          <button type="submit">Suchen</button>
-          <button type="button" class="ghost" id="lucky">Auf gut Glück</button>
-        </div>
-      </form>
-      <p class="pulse" id="pulse"></p>
+      <p class="tagline">Ab 20 Minuten Verspätung ist bei Sparpreisen die Zugbindung weg. Wie oft passiert das?</p>
+      <div class="hero" id="hero"></div>
+      <label class="pick">Wohin fährst du?
+        <select id="bf" aria-label="Zielbahnhof"><option value="">Zielbahnhof wählen</option></select>
+      </label>
     </div>
     <section id="results" class="results" aria-live="polite"></section>
   </main>

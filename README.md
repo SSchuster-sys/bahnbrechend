@@ -9,7 +9,7 @@
 
 Gleis 20 fragt jede Stunde die Ankunftstafeln von 20 Bahnhöfen zwischen Bamberg, Köln, Neuss und Freiburg bei der Deutschen Bahn ab, speichert Soll- und Ist-Zeit und rechnet daraus:
 
-- **Suche:** Zug oder Bahnhof eingeben, Antwort in einem Satz
+- **Start:** Zielbahnhof wählen, sehen, welche Züge dort wie oft 20 Minuten zu spät kommen
 - **Statistik:** Verteilung, Tagesverlauf, Bahnhöfe mit Unsicherheitsspanne, Fern- und Regionalverkehr
 - **Mein Ticket:** Ist die Zugbindung gefallen, was steht mir zu? Dazu ein Ticket-Lotto
 

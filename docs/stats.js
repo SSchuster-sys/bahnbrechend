@@ -68,7 +68,7 @@ G20.start(function (data) {
 
     var top = s.trains.filter(function (t) { return t.type === typ && t.n >= 3; }).slice(0, 5);
     $("#top").innerHTML = top.length ? top.map(function (t) {
-      return '<li><a href="./?q=' + encodeURIComponent(t.train) + '">' + esc(t.train) + "</a> in " + esc(t.station) + " " +
+      return '<li><a href="./?bf=' + t.eva + '">' + esc(t.train) + "</a> in " + esc(t.station) + " " +
         G20.pill(t.share) + ' <span class="muted">' + t.lifted + " von " + t.n + "</span></li>";
     }).join("") : '<li class="empty">Noch kein Zug mit genug Messungen.</li>';
   }
