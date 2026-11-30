@@ -7,7 +7,7 @@
 [![Daten sammeln](https://github.com/SSchuster-sys/bahnbrechend/actions/workflows/collect.yml/badge.svg)](https://github.com/SSchuster-sys/bahnbrechend/actions/workflows/collect.yml)
 [![Tests](https://github.com/SSchuster-sys/bahnbrechend/actions/workflows/tests.yml/badge.svg)](https://github.com/SSchuster-sys/bahnbrechend/actions/workflows/tests.yml)
 
-Gleis 20 fragt jede Stunde die Ankunftstafeln von 21 Bahnhöfen zwischen Bamberg, Köln, Neuss und Freiburg bei der Deutschen Bahn ab, speichert Soll- und Ist-Zeit und rechnet daraus:
+Gleis 20 fragt jede Stunde die Ankunftstafeln von 20 Bahnhöfen zwischen Bamberg, Köln, Neuss und Freiburg bei der Deutschen Bahn ab, speichert Soll- und Ist-Zeit und rechnet daraus:
 
 - **Suche:** Zug oder Bahnhof eingeben, Antwort in einem Satz
 - **Statistik:** Verteilung, Tagesverlauf, Bahnhöfe mit Unsicherheitsspanne, Fern- und Regionalverkehr
