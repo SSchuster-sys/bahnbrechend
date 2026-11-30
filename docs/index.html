@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gleis 20</title>
+  <meta name="description" content="Eigene Messung: Wie oft wird im Fernverkehr die Zugbindung aufgehoben? Stündlich aktualisiert über die OpenBoards API der DB.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3d4c'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23ffb020'%3E20%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#"><span class="brand-mark">20</span><span>Gleis 20</span></a>
+      <nav>
+        <a href="#uebersicht">Übersicht</a>
+        <a href="#zuege">Züge</a>
+        <a href="#tickets">Meine Tickets</a>
+        <a href="#rechner">Rechner</a>
+        <a href="#methode">Methode</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Eigene Messung im Fernverkehr</p>
+      <h1>Wie oft wird die Zugbindung aufgehoben?</h1>
+      <p class="lead">Ab <strong>20 Minuten</strong> erwarteter Verspätung am Ziel oder bei einem Ausfall gilt ein Sparpreis-Ticket für jeden späteren Zug. Gleis 20 misst stündlich an <span id="station-count">mehreren</span> Bahnhöfen, wie oft das passiert, und prüft deine eigenen Tickets.</p>
+      <p class="stand" id="stand">Daten werden geladen …</p>
+    </section>
+
+    <section class="kpis" id="kpis" aria-label="Kennzahlen"></section>
+
+    <section id="uebersicht" class="block">
+      <div class="block-head">
+        <h2>Übersicht</h2>
+        <p>Anteil der Ankünfte mit 20 Minuten Verspätung oder mehr, Ausfälle eingerechnet.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Nach Bahnhof</h3>
+          <div id="stations-bars" class="bars"></div>
+        </div>
+        <div class="card">
+          <h3>Verlauf pro Tag</h3>
+          <div class="chart-box" id="daily-chart"></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Wann es knirscht</h3>
+        <p class="hint">Wochentag und geplante Ankunftsstunde. Je dunkler, desto öfter 20 Minuten oder mehr.</p>
+        <div id="heatmap" class="heatmap"></div>
+      </div>
+    </section>
+
+    <section id="zuege" class="block">
+      <div class="block-head">
+        <h2>Züge</h2>
+        <p>Sortiert nach einer vorsichtigen Schätzung: Züge mit wenigen Messungen rutschen nach unten, damit ein einzelner Ausreißer nicht ganz oben steht.</p>
+      </div>
+      <div class="card">
+        <div class="toolbar">
+          <input id="train-search" type="search" placeholder="Zug oder Bahnhof suchen, z. B. ICE 623 oder Köln" aria-label="Zug suchen">
+          <label class="check"><input type="checkbox" id="min-n" checked> nur Züge mit mindestens 3 Messungen</label>
+        </div>
+        <div class="table-wrap">
+          <table class="trains">
+            <thead><tr><th>Zug</th><th>Ankunft in</th><th class="num">Messungen</th><th class="num">≥ 20 min</th><th class="num">Ø</th><th>Letzte Fahrten</th></tr></thead>
+            <tbody id="train-rows"></tbody>
+          </table>
+        </div>
+        <p class="hint" id="train-foot"></p>
+      </div>
+    </section>
+
+    <section id="tickets" class="block">
+      <div class="block-head">
+        <h2>Meine Tickets</h2>
+        <p>Trag ein Ticket ein. Gleis 20 schaut in den Messdaten nach, ob die Zugbindung aufgehoben wurde, wie viel Entschädigung dir zusteht und bis wann du das Ticket noch nutzen kannst. Die Tickets bleiben nur in deinem Browser, nichts wird hochgeladen.</p>
+      </div>
+      <div class="grid-ticket">
+        <form id="ticket-form" class="card form">
+          <label>Zug<input name="train" required placeholder="ICE 623" autocomplete="off"></label>
+          <label>Reisetag<input name="date" type="date" required></label>
+          <label>Zielbahnhof<select name="eva" id="ticket-eva" required></select></label>
+          <label>Preis in Euro<input name="price" type="number" min="0" step="0.01" required placeholder="29.99"></label>
+          <button type="submit">Ticket prüfen</button>
+          <p class="hint">Gemessen wird nur an den Bahnhöfen in der Liste. Liegt dein Ziel woanders, wähle den letzten gemessenen Halt davor.</p>
+        </form>
+        <div id="ticket-list" class="ticket-list"></div>
+      </div>
+    </section>
+
+    <section id="rechner" class="block">
+      <div class="block-head">
+        <h2>Rechner</h2>
+        <p>Zwei kleine Rechner für die Regeln, die hinter Gleis 20 stehen.</p>
+      </div>
+      <div class="grid-2">
+        <form class="card form" id="rights-form">
+          <h3>Fahrgastrechte</h3>
+          <label>Ticketpreis in Euro<input name="price" type="number" min="0" step="0.01" value="49.90"></label>
+          <label>Verspätung am Ziel in Minuten<input name="delay" type="number" min="0" step="1" value="75"></label>
+          <output id="rights-out" class="out"></output>
+        </form>
+        <form class="card form" id="flex-form">
+          <h3>Sparpreis oder Flexpreis?</h3>
+          <p class="hint">Du musst flexibel sein, aber Flexpreis ist teuer. Ein Sparpreis wird flexibel, wenn die Zugbindung fällt. Klappt das nicht, brauchst du doch noch ein Flexticket. Ab welcher Wahrscheinlichkeit lohnt sich der Sparpreis im Mittel?</p>
+          <label>Sparpreis in Euro<input name="spar" type="number" min="0" step="0.01" value="29.99"></label>
+          <label>Flexpreis in Euro<input name="flex" type="number" min="0.01" step="0.01" value="119.90"></label>
+          <label>Zug aus den Messdaten (optional)<select name="train" id="flex-train"><option value="">eigene Schätzung</option></select></label>
+          <label>Wahrscheinlichkeit in %<input name="p" type="number" min="0" max="100" step="1" value="30"></label>
+          <output id="flex-out" class="out"></output>
+        </form>
+      </div>
+    </section>
+
+    <section id="methode" class="block">
+      <div class="block-head"><h2>Methode und Grenzen</h2></div>
+      <div class="card prose">
+        <ol>
+          <li><strong>Sammeln:</strong> Jede Stunde fragt ein Python-Skript über GitHub Actions die Ankunftstafeln der <em>OpenBoards API</em> der Deutschen Bahn ab, drei Stunden zurück und eine halbe Stunde voraus. Gespeichert werden nur Fernverkehrszüge.</li>
+          <li><strong>Speichern:</strong> Eine CSV-Datei pro Tag im Repository. Jeder Halt hat einen eindeutigen Schlüssel, ein zweiter Lauf aktualisiert statt zu verdoppeln.</li>
+          <li><strong>Auswerten:</strong> Gezählt wird eine Ankunft erst, wenn sie vorbei ist. Vorher ist die Verspätung nur eine Prognose.</li>
+          <li><strong>Anzeigen:</strong> Diese Seite liest die fertigen Kennzahlen als JSON. Sie braucht keinen Server und keinen API-Schlüssel.</li>
+        </ol>
+        <h3>Was die Zahlen nicht können</h3>
+        <ul>
+          <li>Gemessen wird an einzelnen Bahnhöfen, nicht unbedingt an deinem Ziel. Für die Zugbindung zählt die erwartete Verspätung am Zielbahnhof auf dem Ticket.</li>
+          <li>Die letzte gesehene Zeit ist die letzte Meldung der DB, nicht eine Messung am Bahnsteig. Fällt ein stündlicher Lauf aus, kann ein Wert fehlen.</li>
+          <li>Wenige Messungen heißen wenig Sicherheit. Darum steht bei jedem Zug, wie oft er gemessen wurde.</li>
+          <li>Ob die Zugbindung wirklich aufgehoben ist, zeigt verbindlich nur der DB Navigator. Screenshot machen, der Hinweis verschwindet nach ein paar Tagen.</li>
+        </ul>
+        <p class="hint">Regeln laut bahn.de, Stand November 2026: Zugbindung aufgehoben ab 20 Minuten erwarteter Verspätung am Ziel, bei Ausfall oder verpasstem Anschluss. Danach gilt das Ticket für eine spätere Verbindung bis zu einem Jahr nach dem ursprünglichen Reisetag. Entschädigung 25 % ab 60 Minuten, 50 % ab 120 Minuten. Beträge unter 4 Euro werden nicht ausgezahlt. Keine Rechtsberatung.</p>
+        <p class="hint">Datenquelle: DB InfraGO AG, OpenBoards API über den DB API Marketplace. Nicht kommerzielles Privatprojekt, kein Angebot der Deutschen Bahn.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <span>Gleis 20 · Quellcode und Rohdaten im Repository</span>
+    <button id="theme-toggle" type="button" aria-label="Hell oder dunkel">Hell / Dunkel</button>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
