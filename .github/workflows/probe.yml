@@ -6,13 +6,19 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: GTFS-Beispiel auf eigenen Branch legen
         run: |
           mkdir s && cd s && git init -q -b gtfs-sample
-          curl -sSfL -A gleis20 -o fv_free.zip https://download.gtfs.de/germany/fv_free/latest.zip
+          curl -sSfL -A gleis20 -o rv_free.zip https://download.gtfs.de/germany/rv_free/latest.zip
+          ls -la rv_free.zip
+          unzip -l rv_free.zip
+          unzip -p rv_free.zip trips.txt | head -3
+          unzip -p rv_free.zip routes.txt | head -5
           git config user.name gleis20-bot
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add fv_free.zip && git commit -qm "GTFS-Beispiel zum Entwickeln"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gtfs-sample
+          if [ $(stat -c %s rv_free.zip) -lt 95000000 ]; then
+            git add rv_free.zip && git commit -qm "GTFS-Beispiel Regionalverkehr"
+            git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gtfs-sample:gtfs-sample-rv
+          fi
