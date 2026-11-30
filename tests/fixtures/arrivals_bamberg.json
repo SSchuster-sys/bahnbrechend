@@ -1,0 +1,35 @@
+{
+  "_hinweis": "Handgeschriebenes Testbeispiel im Format von OpenBoards 1.0.3, keine echten Daten",
+  "arrivals": [
+    {
+      "evaNumber": "8000025", "journeyId": "j-623",
+      "timeSchedule": "2026-11-29T13:12:00+01:00", "time": "2026-11-29T13:36:00+01:00", "timeType": "REAL",
+      "journeyInfo": {"origin": {"evaNumber": "8011160"}, "destination": {"evaNumber": "8000261"}},
+      "transport": {"type": "HIGH_SPEED_TRAIN", "category": "ICE", "journeyNumber": 623}
+    },
+    {
+      "evaNumber": "8000025", "journeyId": "j-1505",
+      "timeSchedule": "2026-11-29T13:55:00+01:00", "time": "2026-11-29T13:55:00+01:00", "timeType": "SCHEDULE",
+      "cancelled": true,
+      "journeyInfo": {"origin": {"evaNumber": "8000261"}, "destination": {"evaNumber": "8011160"}},
+      "transport": {"type": "HIGH_SPEED_TRAIN", "category": "ICE", "journeyNumber": 1505}
+    },
+    {
+      "evaNumber": "8000025", "journeyId": "j-2083",
+      "timeSchedule": "2026-11-29T13:40:00+01:00", "time": "2026-11-29T13:41:00+01:00", "timeType": "REAL",
+      "journeyInfo": {"origin": {"evaNumber": "8000261"}, "destination": {"evaNumber": "8011160"}},
+      "transport": {"type": "INTERCITY_TRAIN", "category": "IC", "journeyNumber": 2083}
+    },
+    {
+      "evaNumber": "8099999", "journeyId": "j-nachbar",
+      "timeSchedule": "2026-11-29T13:30:00+01:00", "time": "2026-11-29T13:30:00+01:00", "timeType": "REAL",
+      "transport": {"type": "HIGH_SPEED_TRAIN", "category": "ICE", "journeyNumber": 9}
+    }
+  ],
+  "stopPlaces": [
+    {"evaNumber": "8000025", "localizedNames": [{"language": "deu", "name": "Bamberg"}]},
+    {"evaNumber": "8011160", "localizedNames": [{"language": "deu", "name": "Berlin Hbf"}]},
+    {"evaNumber": "8000261", "localizedNames": [{"language": "deu", "name": "München Hbf"}]}
+  ],
+  "meta": {"consideredStopPlaces": ["8000025"]}
+}
