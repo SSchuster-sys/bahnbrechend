@@ -77,6 +77,9 @@ def test_auswertung(tmp_path):
     feed = (tmp_path / "out" / "feed.xml").read_text(encoding="utf-8")
     assert f"<title>ICE 623 | {EVA} | 2026-11-29 | 13:12</title>" in feed
     assert "delay=24;cancelled=0;lifted=1" in feed
+    csv_text = (tmp_path / "out" / "ankuenfte.csv").read_text(encoding="utf-8")
+    assert csv_text.startswith("date,time,hour,weekday,eva,station,train,type,route,delay,cancelled,lifted")
+    assert f"2026-11-29,13:12,13,So,{EVA}," in csv_text
 
 
 def test_alte_dateien_werden_gelesen(tmp_path):

@@ -166,7 +166,21 @@ def build(data_dir, out_dir, recent_days=45, jetzt=None):
     _write(out / "summary.json", summary)
     _write(out / "recent.json", {"columns": ["date", "train", "eva", "time", "delay", "cancelled"], "rows": recent})
     _write_feed(out / "feed.xml", [a for a in alle if a["date"] >= (jetzt - timedelta(days=3)).strftime("%Y-%m-%d")], jetzt)
+    grenze_bi = (jetzt - timedelta(days=90)).strftime("%Y-%m-%d")
+    _write_csv(out / "ankuenfte.csv", [a for a in alle if a["date"] >= grenze_bi])
     return summary
+
+
+def _write_csv(pfad, ankuenfte):
+    """Alle Ankünfte der letzten 90 Tage als eine CSV-Datei, z. B. für Power BI oder Excel."""
+    import csv
+    with pfad.open("w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["date", "time", "hour", "weekday", "eva", "station", "train", "type", "route", "delay", "cancelled", "lifted"])
+        for a in sorted(ankuenfte, key=lambda a: a["planned"]):
+            frei = int(a["cancelled"] or a["delay"] >= ZUGBINDUNG_MINUTEN)
+            w.writerow([a["date"], f"{a['planned']:%H:%M}", a["planned"].hour, WOCHENTAGE[a["planned"].weekday()],
+                        a["eva"], a["station"], a["train"], a["type"], a["route"], a["delay"], int(a["cancelled"]), frei])
 
 
 def _write_feed(pfad, ankuenfte, jetzt):
