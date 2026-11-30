@@ -165,7 +165,30 @@ def build(data_dir, out_dir, recent_days=45, jetzt=None):
 
     _write(out / "summary.json", summary)
     _write(out / "recent.json", {"columns": ["date", "train", "eva", "time", "delay", "cancelled"], "rows": recent})
+    _write_feed(out / "feed.xml", [a for a in alle if a["date"] >= (jetzt - timedelta(days=3)).strftime("%Y-%m-%d")], jetzt)
     return summary
+
+
+def _write_feed(pfad, ankuenfte, jetzt):
+    """RSS-Feed der letzten drei Tage. Power Automate liest ihn mit dem kostenlosen RSS-Connector.
+
+    Titel: "Zug | EVA | Datum", damit ein Flow genau eine Ankunft findet.
+    Beschreibung: Verspätung, Ausfall und ob die Zugbindung aufgehoben ist.
+    """
+    from xml.sax.saxutils import escape
+    items = []
+    for a in sorted(ankuenfte, key=lambda a: a["planned"], reverse=True):
+        frei = int(a["cancelled"] or a["delay"] >= ZUGBINDUNG_MINUTEN)
+        schluessel = f"{a['train']} | {a['eva']} | {a['date']}"
+        items.append(
+            f"<item><title>{escape(schluessel)}</title><guid isPermaLink=\"false\">{escape(schluessel)}</guid>"
+            f"<description>delay={a['delay']};cancelled={int(a['cancelled'])};lifted={frei};station={escape(a['station'])}</description>"
+            f"<pubDate>{a['planned'].strftime('%a, %d %b %Y %H:%M:00')} +0100</pubDate></item>"
+        )
+    pfad.write_text(
+        '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Gleis 20 Ankünfte</title>'
+        "<link>https://sschuster-sys.github.io/bahnbrechend/</link><description>Ankünfte der letzten drei Tage</description>"
+        + "".join(items) + "</channel></rss>", encoding="utf-8")
 
 
 def _write(pfad, daten):
