@@ -1,16 +1,18 @@
 name: Test Fahrplanquelle
 on:
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - env:
-          DB_CLIENT_ID: ${{ secrets.DB_CLIENT_ID }}
-          DB_API_KEY: ${{ secrets.DB_API_KEY }}
-        run: python tools/probe.py
+      - name: GTFS-Beispiel auf eigenen Branch legen
+        run: |
+          mkdir s && cd s && git init -q -b gtfs-sample
+          curl -sSfL -A gleis20 -o fv_free.zip https://download.gtfs.de/germany/fv_free/latest.zip
+          git config user.name gleis20-bot
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fv_free.zip && git commit -qm "GTFS-Beispiel zum Entwickeln"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gtfs-sample
