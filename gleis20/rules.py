@@ -1,6 +1,6 @@
 """Regeln rund um Zugbindung und Fahrgastrechte (Stand November 2026, ohne Gewähr).
 
-Dieselben Regeln stehen für die Webseite noch einmal in docs/app.js.
+Dieselben Regeln stehen für die Webseite noch einmal in docs/common.js.
 """
 
 import math
@@ -28,29 +28,22 @@ def entschaedigung(preis, verspaetung_min, mindestbetrag=4.0):
     return betrag if betrag >= mindestbetrag else 0.0
 
 
-def flex_schwelle(sparpreis, flexpreis):
-    """Ab welcher Wahrscheinlichkeit ist ein Sparpreis im Mittel günstiger als ein Flexpreis,
-    wenn man auf jeden Fall flexibel sein muss?
-
-    Kosten Sparpreis-Weg im Mittel: S + (1 - p) * F  (klappt es nicht, braucht man doch Flex)
-    Kosten Flexpreis:               F
-    Günstiger, wenn S + (1 - p) * F < F, also wenn p > S / F.
-    """
-    if flexpreis <= 0:
-        raise ValueError("Flexpreis muss größer als 0 sein")
-    return sparpreis / flexpreis
+def mindestens_eins(p, n):
+    """Wahrscheinlichkeit, dass von n Tickets mindestens eins frei wird (unabhängig angenommen)."""
+    return 1 - (1 - p) ** n
 
 
-def wilson_untergrenze(treffer, n, z=1.96):
-    """Vorsichtige Untergrenze für einen Anteil (95 %-Wilson-Intervall).
+def wilson(treffer, n, z=1.96):
+    """95-%-Spanne für einen Anteil (Wilson-Intervall).
 
-    Damit steht ein Zug mit 1 von 1 Verspätungen nicht vor einem Zug mit
-    30 von 40: Bei kleiner Stichprobe ist die Untergrenze niedrig.
+    Bei 1 von 1 ist die Spanne riesig, bei 30 von 40 eng. Darum sortiert
+    Gleis 20 Züge nach der Untergrenze: Ausreißer mit wenigen Fahrten
+    landen nicht oben.
     """
     if n == 0:
-        return 0.0
+        return 0.0, 0.0
     p = treffer / n
     nenner = 1 + z * z / n
     mitte = p + z * z / (2 * n)
     abstand = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))
-    return max(0.0, (mitte - abstand) / nenner)
+    return max(0.0, (mitte - abstand) / nenner), min(1.0, (mitte + abstand) / nenner)

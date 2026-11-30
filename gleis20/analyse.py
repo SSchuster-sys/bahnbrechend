@@ -1,115 +1,161 @@
-"""Wertet die gesammelten Halte aus und schreibt JSON-Dateien für die Webseite."""
+"""Wertet die gesammelten Ankünfte aus und schreibt JSON-Dateien für die Webseite.
 
-import csv
+Kennzahlen (pro Gruppe, z. B. Bahnhof, Zug oder Stunde):
+- share:     Anteil mit 20 Minuten oder mehr oder Ausfall (Zugbindung aufgehoben)
+- lo, hi:    95-%-Spanne für diesen Anteil (Wilson). Bei wenigen Fahrten ist sie breit.
+- punctual:  Anteil pünktlich nach DB-Definition: unter 6 Minuten, ohne Ausfälle
+- median:    typische Verspätung (die Hälfte ist weniger, die Hälfte mehr verspätet)
+- p90:       jeder zehnte Zug ist mindestens so spät
+Der Mittelwert fehlt bewusst: Wenige sehr späte Züge verzerren ihn stark.
+"""
+
 import json
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from . import ZUGBINDUNG_MINUTEN
-from .rules import wilson_untergrenze
-from .store import is_final, to_dt
+from .rules import wilson
+from .store import is_final, read_all, to_dt
 
 WOCHENTAGE = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
-
-
-def read_all(data_dir):
-    for datei in sorted(Path(data_dir).glob("*/*.csv")):
-        with datei.open(encoding="utf-8", newline="") as f:
-            yield from csv.DictReader(f)
+TYPEN = ("fern", "regional")
+# Klassen für das Histogramm, in Minuten (untere Grenze)
+KLASSEN = [0, 6, 10, 20, 30, 45, 60, 90, 120]
 
 
 def ankuenfte(zeilen):
-    """Nur abgeschlossene Ankünfte zählen: dort entscheidet sich die Zugbindung."""
+    """Nur abgeschlossene Ankünfte zählen."""
     for z in zeilen:
-        if not z["planned_arr"] or not is_final(z):
+        if not is_final(z):
             continue
         yield {
             "date": z["date"],
             "eva": z["eva"],
             "station": z["station"],
             "train": z["train"],
+            "type": z["type"] or "fern",
             "route": f"{z['origin']} → {z['destination']}",
-            "planned": to_dt(z["planned_arr"]),
-            "delay": int(z["arr_delay"] or 0),
+            "planned": to_dt(z["planned"]),
+            "delay": int(z["delay"] or 0),
             "cancelled": z["cancelled"] == "1",
         }
 
 
-def _kennzahlen(liste):
+def _quantil(werte, q):
+    if not werte:
+        return 0
+    werte = sorted(werte)
+    return werte[min(len(werte) - 1, int(q * len(werte)))]
+
+
+def kennzahlen(liste):
     n = len(liste)
-    verspaetet = sum(1 for a in liste if a["cancelled"] or a["delay"] >= ZUGBINDUNG_MINUTEN)
-    ausfaelle = sum(1 for a in liste if a["cancelled"])
+    frei = sum(1 for a in liste if a["cancelled"] or a["delay"] >= ZUGBINDUNG_MINUTEN)
+    ausfall = sum(1 for a in liste if a["cancelled"])
     gefahren = [a["delay"] for a in liste if not a["cancelled"]]
+    lo, hi = wilson(frei, n)
     return {
         "n": n,
-        "lifted": verspaetet,
-        "share": round(verspaetet / n, 3) if n else 0,
-        "cancelled": ausfaelle,
-        "avg_delay": round(sum(gefahren) / len(gefahren), 1) if gefahren else 0,
-        "max_delay": max(gefahren) if gefahren else 0,
+        "lifted": frei,
+        "share": round(frei / n, 3) if n else 0,
+        "lo": round(lo, 3),
+        "hi": round(hi, 3),
+        "cancelled": ausfall,
+        "punctual": round(sum(1 for d in gefahren if d < 6) / len(gefahren), 3) if gefahren else 0,
+        "median": _quantil(gefahren, 0.5),
+        "p90": _quantil(gefahren, 0.9),
     }
+
+
+def _kurz(liste):
+    k = kennzahlen(liste)
+    return {f: k[f] for f in ("n", "lifted", "share", "lo", "hi", "punctual")}
+
+
+def _histogramm(liste):
+    zaehler = Counter()
+    for a in liste:
+        if a["cancelled"]:
+            zaehler["x"] += 1
+            continue
+        klasse = max(i for i, g in enumerate(KLASSEN) if max(a["delay"], 0) >= g)
+        zaehler[klasse] += 1
+    return [zaehler[i] for i in range(len(KLASSEN))] + [zaehler["x"]]
 
 
 def build(data_dir, out_dir, recent_days=45, jetzt=None):
     jetzt = jetzt or datetime.now(ZoneInfo("Europe/Berlin")).replace(tzinfo=None)
     alle = list(ankuenfte(read_all(data_dir)))
+    nach_typ = {t: [a for a in alle if a["type"] == t] for t in TYPEN}
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
 
+    # Bahnhöfe
     stationen = defaultdict(list)
-    zuege = defaultdict(list)
-    heatmap = defaultdict(list)
-    tage = defaultdict(list)
     for a in alle:
         stationen[(a["eva"], a["station"])].append(a)
-        zuege[(a["train"], a["eva"])].append(a)
-        heatmap[(a["planned"].weekday(), a["planned"].hour)].append(a)
-        tage[a["date"]].append(a)
+    station_liste = []
+    for (eva, name), liste in stationen.items():
+        eintrag = {"eva": eva, "station": name, **kennzahlen(liste)}
+        for t in TYPEN:
+            teil = [a for a in liste if a["type"] == t]
+            eintrag[t] = _kurz(teil) if teil else None
+        station_liste.append(eintrag)
+    station_liste.sort(key=lambda s: -s["share"])
 
+    # Züge (pro Zug und Bahnhof)
+    zuege = defaultdict(list)
+    for a in alle:
+        zuege[(a["train"], a["eva"])].append(a)
     zug_liste = []
     for (zug, eva), liste in zuege.items():
-        k = _kennzahlen(liste)
         liste.sort(key=lambda a: a["planned"])
-        k.update({
-            "train": zug,
-            "eva": eva,
-            "station": liste[-1]["station"],
-            "route": liste[-1]["route"],
-            "time": f"{liste[-1]['planned']:%H:%M}",
-            "score": round(wilson_untergrenze(k["lifted"], k["n"]), 3),
+        k = kennzahlen(liste)
+        zeiten = Counter(f"{a['planned']:%H:%M}" for a in liste)
+        zug_liste.append({
+            "train": zug, "eva": eva, "station": liste[-1]["station"], "type": liste[-1]["type"],
+            "route": liste[-1]["route"], "time": zeiten.most_common(1)[0][0],
+            **{f: k[f] for f in ("n", "lifted", "share", "lo", "hi", "median", "cancelled")},
             # letzte 14 Fahrten: Verspätung in Minuten, None = Ausfall
             "history": [None if a["cancelled"] else a["delay"] for a in liste[-14:]],
         })
-        zug_liste.append(k)
-    zug_liste.sort(key=lambda k: (-k["score"], -k["share"], -k["n"]))
+    zug_liste.sort(key=lambda z: (-z["lo"], -z["share"], -z["n"]))
+
+    # Zeitmuster
+    def nach(schluessel, liste, anzahl):
+        gruppen = defaultdict(list)
+        for a in liste:
+            gruppen[schluessel(a)].append(a)
+        return [_kurz(gruppen[i]) for i in range(anzahl)]
+
+    tage = defaultdict(list)
+    for a in alle:
+        tage[a["date"]].append(a)
+
+    heatmap = defaultdict(list)
+    for a in nach_typ["fern"]:
+        heatmap[(a["planned"].weekday(), a["planned"].hour)].append(a)
 
     summary = {
         "generated_at": jetzt.strftime("%Y-%m-%dT%H:%M"),
         "threshold": ZUGBINDUNG_MINUTEN,
-        "period": {
-            "from": min(tage) if tage else None,
-            "to": max(tage) if tage else None,
-            "days": len(tage),
-        },
-        "totals": _kennzahlen(alle),
-        "stations": sorted(
-            ({"eva": eva, "station": name, **_kennzahlen(l)} for (eva, name), l in stationen.items()),
-            key=lambda s: -s["share"],
-        ),
+        "period": {"from": min(tage) if tage else None, "to": max(tage) if tage else None, "days": len(tage)},
+        "total": kennzahlen(alle),
+        "types": {t: kennzahlen(nach_typ[t]) for t in TYPEN},
+        "classes": KLASSEN,
+        "hist": {t: _histogramm(nach_typ[t]) for t in TYPEN},
+        "by_hour": {t: nach(lambda a: a["planned"].hour, nach_typ[t], 24) for t in TYPEN},
+        "by_weekday": {t: nach(lambda a: a["planned"].weekday(), nach_typ[t], 7) for t in TYPEN},
+        "weekdays": WOCHENTAGE,
+        "heatmap": [{"wd": wd, "h": h, **_kurz(l)} for (wd, h), l in sorted(heatmap.items())],
+        "daily": [{"date": d, **_kurz(l)} for d, l in sorted(tage.items())],
+        "stations": station_liste,
         "trains": zug_liste,
-        "heatmap": {
-            "weekdays": WOCHENTAGE,
-            "cells": [
-                {"weekday": wd, "hour": h, "n": len(l), "share": _kennzahlen(l)["share"]}
-                for (wd, h), l in sorted(heatmap.items())
-            ],
-        },
-        "daily": [{"date": d, **_kennzahlen(l)} for d, l in sorted(tage.items())],
     }
 
-    # Für den Ticket-Wächter: einzelne Ankünfte der letzten Wochen
+    # Für „Ticket prüfen“: einzelne Ankünfte der letzten Wochen
     grenze = (jetzt - timedelta(days=recent_days)).strftime("%Y-%m-%d")
     recent = [
         [a["date"], a["train"], a["eva"], f"{a['planned']:%H:%M}", a["delay"], int(a["cancelled"])]

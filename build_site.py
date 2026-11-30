@@ -15,5 +15,5 @@ if __name__ == "__main__":
     Path("docs/data/stations.json").write_text(
         json.dumps(stationen, ensure_ascii=False), encoding="utf-8"
     )
-    t = summary["totals"]
+    t = summary["total"]
     print(f"{t['n']} Ankünfte ausgewertet, {t['lifted']} mit aufgehobener Zugbindung ({t['share']:.0%})")

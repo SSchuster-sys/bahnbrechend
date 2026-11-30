@@ -1,6 +1,6 @@
 import pytest
 
-from gleis20.rules import entschaedigung, flex_schwelle, wilson_untergrenze, zugbindung_aufgehoben
+from gleis20.rules import entschaedigung, mindestens_eins, wilson, zugbindung_aufgehoben
 
 
 def test_zugbindung():
@@ -18,9 +18,11 @@ def test_mindestbetrag():
     assert entschaedigung(12, 70) == 0.0  # 3 Euro liegt unter 4 Euro
 
 
-def test_flex_schwelle():
-    assert flex_schwelle(30, 120) == 0.25
+def test_mindestens_eins():
+    assert round(mindestens_eins(0.3, 2), 2) == 0.51
 
 
 def test_kleine_stichprobe_zaehlt_weniger():
-    assert wilson_untergrenze(1, 1) < wilson_untergrenze(30, 40)
+    assert wilson(1, 1)[0] < wilson(30, 40)[0]
+    lo, hi = wilson(30, 40)
+    assert lo < 0.75 < hi
