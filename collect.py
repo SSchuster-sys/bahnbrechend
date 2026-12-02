@@ -23,7 +23,10 @@ BERLIN = ZoneInfo("Europe/Berlin")
 DATA_DIR = "data"
 # Zeitfenster relativ zu jetzt, in Minuten. Das letzte reicht etwas in die
 # Zukunft, damit schon bekannte Ausfälle und Prognosen sichtbar werden.
-FENSTER = [(-180, -120), (-120, -60), (-60, 0), (0, 30)]
+# GitHub startet geplante Läufe unzuverlässig, manchmal stundenlang gar nicht.
+# Darum schaut jeder Lauf 12 Stunden zurück: So geht nichts verloren, solange
+# mindestens alle 12 Stunden ein Lauf klappt.
+FENSTER = [(-60 * (h + 1), -60 * h) for h in range(11, -1, -1)] + [(0, 30)]
 
 
 def main():
