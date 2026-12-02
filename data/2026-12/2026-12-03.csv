@@ -1,0 +1,2 @@
+date,eva,station,stop_id,train,category,type,origin,destination,planned,actual,delay,cancelled,last_seen
+2026-12-03,8000085,Düsseldorf Hbf,20261202-6a43d6f6-7a2c-3498-b935-0b2e0210f252,ICE 209,ICE,fern,Hamburg-Altona,Köln Hbf,2026-12-03T00:33,2026-12-02T01:50,-1363,0,2026-12-02T02:06
