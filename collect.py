@@ -1,11 +1,11 @@
-"""Sammler: fragt für jeden Bahnhof die Ankünfte der letzten drei Stunden ab und speichert sie.
+"""Sammler: fragt für jeden Bahnhof die Ankünfte der letzten zwölf Stunden ab und speichert sie.
 
-Läuft stündlich über GitHub Actions (.github/workflows/collect.yml),
+Läuft zweimal pro Stunde über GitHub Actions (.github/workflows/collect.yml),
 lokal mit:  python collect.py
 
-Pro Bahnhof vier Anfragen: drei Stunden zurück und eine halbe Stunde voraus,
+Pro Bahnhof 13 Anfragen: zwölf Stunden zurück und eine halbe Stunde voraus,
 je ein Fenster pro Stunde (sonst kürzt die API große Bahnhöfe). Der Rückblick heißt:
-Fällt ein stündlicher Lauf aus, fehlt trotzdem nichts. Und weil die Fenster
+GitHub lässt geplante Läufe oft aus, trotzdem fehlt nichts. Und weil die Fenster
 in der Vergangenheit liegen, sind die Zeiten schon die tatsächlichen.
 Verspätete Züge, die noch unterwegs sind, kommen beim nächsten Lauf dazu.
 """
