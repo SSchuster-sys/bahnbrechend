@@ -144261,6 +144261,7 @@ date,time,hour,weekday,eva,station,train,type,route,delay,cancelled,lifted
 2026-12-20,22:32,22,So,8000274,Neuss Hbf,S 33147,regional,Bergisch Gladbach → Düsseldorf Flughafen Terminal,-1,0,0
 2026-12-20,22:32,22,So,8005556,Siegburg/Bonn,ICE 319,fern,Bruxelles Midi → Frankfurt(Main)Hbf,11,0,0
 2026-12-20,22:32,22,So,8005556,Siegburg/Bonn,S 33272,regional,Köln-Ehrenfeld → Siegburg/Bonn,3,0,0
+2026-12-20,22:33,22,So,8000085,Düsseldorf Hbf,VIA 20039,regional,Emmerich → Düsseldorf Hbf,61,0,1
 2026-12-20,22:33,22,So,8000150,Hanau Hbf,HLB 24382,regional,Laufach → Rüsselsheim Opelwerk,6,0,0
 2026-12-20,22:33,22,So,8000207,Köln Hbf,NX 17375,regional,Solingen Hbf → Bonn-Mehlem,16,0,0
 2026-12-20,22:33,22,So,8000274,Neuss Hbf,NX 89741,regional,Köln/Bonn Flughafen → Dortmund Hbf,32,0,1
@@ -144278,6 +144279,7 @@ date,time,hour,weekday,eva,station,train,type,route,delay,cancelled,lifted
 2026-12-20,22:35,22,So,8000207,Köln Hbf,RB 10839,regional,Mönchengladbach Hbf → Koblenz Hbf,1,0,0
 2026-12-20,22:36,22,So,8000085,Düsseldorf Hbf,ICE 526,fern,München Hbf → Dortmund Hbf,18,0,0
 2026-12-20,22:36,22,So,8000085,Düsseldorf Hbf,S 33154,regional,Düsseldorf Flughafen Terminal → Bergisch Gladbach,1,0,0
+2026-12-20,22:36,22,So,8000206,Koblenz Hbf,RB 12145,regional,Trier Hbf → Koblenz Hbf,55,0,1
 2026-12-20,22:36,22,So,8000207,Köln Hbf,RB 10569,regional,Lüdenscheid → Köln Hansaring,0,0,0
 2026-12-20,22:36,22,So,8000207,Köln Hbf,S 31647,regional,Köln-Nippes → Essen Hbf,0,0,0
 2026-12-20,22:36,22,So,8000284,Nürnberg Hbf,S 39487,regional,Crailsheim → Nürnberg Hbf,0,0,0
@@ -144300,6 +144302,7 @@ date,time,hour,weekday,eva,station,train,type,route,delay,cancelled,lifted
 2026-12-20,22:40,22,So,8000105,Frankfurt(Main)Hbf,RE 4584,regional,Mannheim Hbf → Frankfurt(Main)Hbf,-1,0,0
 2026-12-20,22:40,22,So,8000107,Freiburg(Breisgau) Hbf,RE 17034,regional,Efringen-Kirchen → Riegel-Malterdingen,6,0,0
 2026-12-20,22:40,22,So,8000150,Hanau Hbf,BSV 5296,regional,Groß-Umstadt Wiebelsbach → Hanau Hbf,0,0,0
+2026-12-20,22:40,22,So,8000207,Köln Hbf,ES 401,regional,Bruxelles Midi → Milano Certosa,121,0,1
 2026-12-20,22:40,22,So,8000207,Köln Hbf,S 32044,regional,Düren → Siegburg/Bonn,9,0,0
 2026-12-20,22:40,22,So,8000240,Mainz Hbf,IC 2442,fern,Hannover Hbf → Frankfurt(Main)Hbf,35,0,1
 2026-12-20,22:41,22,So,8000105,Frankfurt(Main)Hbf,RE 4632,regional,Bamberg → Frankfurt(Main)Hbf,6,0,0
@@ -144323,6 +144326,7 @@ date,time,hour,weekday,eva,station,train,type,route,delay,cancelled,lifted
 2026-12-20,22:46,22,So,8000025,Bamberg,S 39206,regional,Hersbruck(l Pegnitz) → Bamberg,1,0,0
 2026-12-20,22:46,22,So,8000207,Köln Hbf,S 33150,regional,Düsseldorf Flughafen Terminal → Bergisch Gladbach,0,0,0
 2026-12-20,22:46,22,So,8000244,Mannheim Hbf,S 38559,regional,Neu-Edingen/Friedrichsfeld → Mannheim Hbf,0,1,1
+2026-12-20,22:47,22,So,8000068,Darmstadt Hbf,FLX 1801,regional,Hamburg Hbf → Stuttgart Hbf,56,0,1
 2026-12-20,22:47,22,So,8000085,Düsseldorf Hbf,NX 89741,regional,Köln/Bonn Flughafen → Dortmund Hbf,38,0,1
 2026-12-20,22:47,22,So,8000105,Frankfurt(Main)Hbf,RB 15334,regional,Heidelberg Hbf → Frankfurt(Main)Hbf,-1,0,0
 2026-12-20,22:47,22,So,8000191,Karlsruhe Hbf,RB 12423,regional,Neustadt(Weinstr)Hbf → Karlsruhe Hbf,-2,0,0
@@ -144341,6 +144345,7 @@ date,time,hour,weekday,eva,station,train,type,route,delay,cancelled,lifted
 2026-12-20,22:49,22,So,8000156,Heidelberg Hbf,RE 15996,regional,Karlsruhe Hbf → Mannheim Hbf,1,0,0
 2026-12-20,22:49,22,So,8000191,Karlsruhe Hbf,RE 15997,regional,Mannheim Hbf → Karlsruhe Hbf,7,0,0
 2026-12-20,22:49,22,So,8000191,Karlsruhe Hbf,RE 4736,regional,Konstanz → Karlsruhe Hbf,11,0,0
+2026-12-20,22:49,22,So,8000207,Köln Hbf,ICE 207,fern,Hamburg-Altona → Köln Hbf,44,0,1
 2026-12-20,22:49,22,So,8000240,Mainz Hbf,vlx 29538,regional,Frankfurt(Main)Hbf → Saarbrücken Hbf,-1,0,0
 2026-12-20,22:49,22,So,8070003,Frankfurt(M) Flughafen Fernbf,ICE 617,fern,Hamburg-Altona → Stuttgart Hbf,-3,0,0
 2026-12-20,22:50,22,So,8000044,Bonn Hbf,S 31967,regional,Euskirchen → Bonn Hbf,0,0,0
@@ -144400,6 +144405,7 @@ date,time,hour,weekday,eva,station,train,type,route,delay,cancelled,lifted
 2026-12-20,22:59,22,So,8000207,Köln Hbf,S 33277,regional,Siegburg/Bonn → Köln-Ehrenfeld,1,0,0
 2026-12-20,22:59,22,So,8000284,Nürnberg Hbf,RE 58237,regional,Würzburg Hbf → Nürnberg Hbf,0,0,0
 2026-12-20,22:59,22,So,8005556,Siegburg/Bonn,S 33274,regional,Köln-Ehrenfeld → Siegburg/Bonn,5,0,0
+2026-12-20,22:59,22,So,8070003,Frankfurt(M) Flughafen Fernbf,IC 2442,fern,Hannover Hbf → Frankfurt(Main)Hbf,31,0,1
 2026-12-20,23:00,23,So,8000085,Düsseldorf Hbf,S 31642,regional,Essen Hbf → Köln-Nippes,0,0,0
 2026-12-20,23:00,23,So,8000105,Frankfurt(Main)Hbf,RB 15636,regional,Dieburg → Frankfurt(Main)Hbf,2,0,0
 2026-12-20,23:00,23,So,8000107,Freiburg(Breisgau) Hbf,S 9969,regional,Breisach → Kirchzarten,-1,0,0
@@ -144426,12 +144432,14 @@ date,time,hour,weekday,eva,station,train,type,route,delay,cancelled,lifted
 2026-12-20,23:05,23,So,8000085,Düsseldorf Hbf,NX 89738,regional,Minden(Westf) → Köln/Bonn Flughafen,5,0,0
 2026-12-20,23:05,23,So,8000085,Düsseldorf Hbf,R 77275,regional,Kaarster See → Düsseldorf Hbf,1,0,0
 2026-12-20,23:05,23,So,8000085,Düsseldorf Hbf,S 31197,regional,Solingen Hbf → Dortmund Hbf,0,0,0
+2026-12-20,23:05,23,So,8000105,Frankfurt(Main)Hbf,ICE 522,fern,München Hbf → Köln Hbf,28,0,1
 2026-12-20,23:05,23,So,8000105,Frankfurt(Main)Hbf,S 35778,regional,Riedstadt-Goddelau → Frankfurt(Main)Hbf,0,0,0
 2026-12-20,23:05,23,So,8000105,Frankfurt(Main)Hbf,VIA 25035,regional,Neuwied → Frankfurt(Main)Hbf,-1,0,0
 2026-12-20,23:05,23,So,8000156,Heidelberg Hbf,S 38470,regional,Osterburken → Germersheim,2,0,0
 2026-12-20,23:05,23,So,8000207,Köln Hbf,NX 17377,regional,Wuppertal-Oberbarmen → Köln Hbf,6,0,0
 2026-12-20,23:06,23,So,8000085,Düsseldorf Hbf,S 33156,regional,Düsseldorf Flughafen Terminal → Bergisch Gladbach,0,0,0
 2026-12-20,23:06,23,So,8000206,Koblenz Hbf,VIA 25032,regional,Frankfurt(Main)Hbf → Neuwied,6,0,0
+2026-12-20,23:06,23,So,8000207,Köln Hbf,IC 2347,fern,Stuttgart Hbf → Dortmund Hbf,27,0,1
 2026-12-20,23:06,23,So,8000207,Köln Hbf,RB 10571,regional,Engelskirchen → Köln Hansaring,0,0,0
 2026-12-20,23:06,23,So,8000207,Köln Hbf,S 31649,regional,Köln-Nippes → Essen Hbf,0,0,0
 2026-12-20,23:06,23,So,8000240,Mainz Hbf,vlx 29587,regional,Bad Kreuznach → Mainz Hbf,5,0,0
@@ -144440,9 +144448,12 @@ date,time,hour,weekday,eva,station,train,type,route,delay,cancelled,lifted
 2026-12-20,23:07,23,So,8000284,Nürnberg Hbf,ICE 805,fern,Berlin Hbf → Nürnberg Hbf,0,0,0
 2026-12-20,23:07,23,So,8001844,Erlangen,S 39212,regional,Hersbruck(l Pegnitz) → Bamberg,1,0,0
 2026-12-20,23:07,23,So,8070003,Frankfurt(M) Flughafen Fernbf,HLB 24382,regional,Laufach → Rüsselsheim Opelwerk,5,0,0
+2026-12-20,23:08,23,So,8000156,Heidelberg Hbf,RE 19216,regional,Heilbronn Hbf → Mannheim Hbf,32,0,1
 2026-12-20,23:08,23,So,8000207,Köln Hbf,ICE 100,fern,Interlaken Ost → Dortmund Hbf,5,0,0
 2026-12-20,23:08,23,So,8000244,Mannheim Hbf,S 38940,regional,Karlsruhe Hbf → Groß-Rohrheim,-1,0,0
+2026-12-20,23:09,23,So,8000085,Düsseldorf Hbf,ICE 542,fern,Berlin Ostbahnhof → Köln Hbf,20,0,1
 2026-12-20,23:09,23,So,8000105,Frankfurt(Main)Hbf,ICE 1552,fern,Leipzig Hbf → Frankfurt(Main)Hbf,0,0,0
+2026-12-20,23:09,23,So,8000105,Frankfurt(Main)Hbf,ICE 272,fern,Chur → Frankfurt(Main)Hbf,55,0,1
 2026-12-20,23:09,23,So,8000105,Frankfurt(Main)Hbf,S 35279,regional,Frankfurt-Höchst → Frankfurt(Main)Hbf,-2,0,0
 2026-12-20,23:09,23,So,8000207,Köln Hbf,S 32051,regional,Siegburg/Bonn → Sindorf,3,0,0
 2026-12-20,23:10,23,So,8000085,Düsseldorf Hbf,S 31838,regional,Hagen Hbf → Mönchengladbach Hbf,16,0,0
@@ -144453,20 +144464,24 @@ date,time,hour,weekday,eva,station,train,type,route,delay,cancelled,lifted
 2026-12-20,23:10,23,So,8000207,Köln Hbf,S 32046,regional,Sindorf → Bonn-Beuel,0,0,0
 2026-12-20,23:11,23,So,8000156,Heidelberg Hbf,S 38424,regional,Bruchsal → Heidelberg Hbf,8,0,0
 2026-12-20,23:11,23,So,8000207,Köln Hbf,NX 26836,regional,Hamm(Westf)Hbf → Aachen Hbf,5,0,0
-2026-12-20,23:11,23,So,8000274,Neuss Hbf,R 77283,regional,Düsseldorf Hbf → Kaarster See,7,0,0
+2026-12-20,23:11,23,So,8000274,Neuss Hbf,R 77283,regional,Düsseldorf Hbf → Kaarster See,16,0,0
+2026-12-20,23:11,23,So,8000274,Neuss Hbf,S 31836,regional,Wuppertal-Oberbarmen → Mönchengladbach Hbf,22,0,1
 2026-12-20,23:11,23,So,8000274,Neuss Hbf,S 31841,regional,Mönchengladbach Hbf → Hagen Hbf,0,0,0
 2026-12-20,23:11,23,So,8000284,Nürnberg Hbf,S 39388,regional,Neumarkt(Oberpf) → Nürnberg Hbf,0,0,0
 2026-12-20,23:11,23,So,8005556,Siegburg/Bonn,S 32044,regional,Düren → Siegburg/Bonn,8,0,0
 2026-12-20,23:12,23,So,8000085,Düsseldorf Hbf,VIA 89900,regional,Dortmund Hbf → Düsseldorf Hbf,10,0,0
 2026-12-20,23:12,23,So,8000105,Frankfurt(Main)Hbf,S 35877,regional,Wiesbaden Hbf → Frankfurt(Main)Hbf,2,0,0
+2026-12-20,23:12,23,So,8000206,Koblenz Hbf,NJ 40421,fern,Amsterdam Centraal → Wien Hbf,30,0,1
+2026-12-20,23:12,23,So,8000206,Koblenz Hbf,NJ 421,fern,Amsterdam Centraal → Innsbruck Hbf,30,0,1
 2026-12-20,23:12,23,So,8000207,Köln Hbf,RB 10436,regional,Kall → Köln Messe/Deutz,-1,0,0
 2026-12-20,23:12,23,So,8000207,Köln Hbf,RE 10937,regional,Aachen Hbf → Köln Messe/Deutz,0,0,0
 2026-12-20,23:12,23,So,8000240,Mainz Hbf,HLB 52932,regional,Darmstadt Hbf → Wiesbaden Hbf,-1,0,0
 2026-12-20,23:12,23,So,8000244,Mannheim Hbf,S 38534,regional,Bensheim → Mannheim Hbf,1,0,0
 2026-12-20,23:12,23,So,8000274,Neuss Hbf,NX 17435,regional,Münster(Westf)Hbf → Krefeld Hbf,5,0,0
+2026-12-20,23:13,23,So,8000105,Frankfurt(Main)Hbf,IC 2442,fern,Hannover Hbf → Frankfurt(Main)Hbf,29,0,1
 2026-12-20,23:13,23,So,8000207,Köln Hbf,S 33153,regional,Bergisch Gladbach → Düsseldorf Hbf,2,0,0
 2026-12-20,23:13,23,So,8000284,Nürnberg Hbf,S 39489,regional,Ansbach → Nürnberg Hbf,-1,0,0
-2026-12-20,23:13,23,So,8005556,Siegburg/Bonn,ICE 524,fern,München Hbf → Köln Hbf,1,0,0
+2026-12-20,23:13,23,So,8005556,Siegburg/Bonn,ICE 524,fern,München Hbf → Köln Hbf,0,0,0
 2026-12-20,23:14,23,So,8000085,Düsseldorf Hbf,Bus 2218,regional,Wuppertal Hbf → Düsseldorf Hbf,0,0,0
 2026-12-20,23:14,23,So,8000150,Hanau Hbf,RE 4634,regional,Würzburg Hbf → Frankfurt(Main)Hbf,6,0,0
 2026-12-20,23:14,23,So,8000207,Köln Hbf,ICE 552,fern,Berlin Ostbahnhof → Koblenz Hbf,2,0,0
@@ -144481,37 +144496,541 @@ date,time,hour,weekday,eva,station,train,type,route,delay,cancelled,lifted
 2026-12-20,23:16,23,So,8000191,Karlsruhe Hbf,S 38375,regional,Germersheim → Karlsruhe Hbf,-4,0,0
 2026-12-20,23:16,23,So,8000207,Köln Hbf,S 33152,regional,Düsseldorf Flughafen Terminal → Bergisch Gladbach,0,0,0
 2026-12-20,23:17,23,So,8000284,Nürnberg Hbf,S 39214,regional,Hartmannshof → Erlangen,0,0,0
+2026-12-20,23:18,23,So,8000068,Darmstadt Hbf,VIA 25226,regional,Erbach(Odenw) → Darmstadt Hbf,11,0,0
+2026-12-20,23:18,23,So,8000107,Freiburg(Breisgau) Hbf,RB 17136,regional,Efringen-Kirchen → Riegel-Malterdingen,39,0,1
 2026-12-20,23:18,23,So,8000107,Freiburg(Breisgau) Hbf,S 9742,regional,Villingen(Schwarzw) → Breisach,0,0,0
 2026-12-20,23:18,23,So,8000207,Köln Hbf,NX 17438,regional,Krefeld Hbf → Köln Hbf,2,0,0
 2026-12-20,23:18,23,So,8000207,Köln Hbf,RE 10041,regional,Köln Messe/Deutz → Euskirchen,2,0,0
 2026-12-20,23:18,23,So,8000284,Nürnberg Hbf,RE 59134,regional,Augsburg Hbf → Nürnberg Hbf,0,0,0
 2026-12-20,23:18,23,So,8000284,Nürnberg Hbf,S 39217,regional,Bamberg → Lauf(links Pegnitz),1,0,0
+2026-12-20,23:19,23,So,8000156,Heidelberg Hbf,FLX 1801,regional,Hamburg Hbf → Stuttgart Hbf,55,0,1
 2026-12-20,23:19,23,So,8000284,Nürnberg Hbf,RE 4935,regional,Saalfeld(Saale) → Nürnberg Hbf,0,0,0
 2026-12-20,23:20,23,So,8000044,Bonn Hbf,S 31969,regional,Euskirchen → Bonn Hbf,1,0,0
+2026-12-20,23:20,23,So,8000085,Düsseldorf Hbf,IC 60403,fern,Amsterdam Centraal → Zürich HB,93,0,1
+2026-12-20,23:20,23,So,8000085,Düsseldorf Hbf,NJ 403,fern,Amsterdam Centraal → Zürich HB,93,0,1
 2026-12-20,23:20,23,So,8000085,Düsseldorf Hbf,NX 26839,regional,Aachen Hbf → Hamm(Westf)Hbf,0,0,0
 2026-12-20,23:20,23,So,8000085,Düsseldorf Hbf,R 89339,regional,Remscheid-Lennep → Düsseldorf Hbf,3,0,0
 2026-12-20,23:20,23,So,8000284,Nürnberg Hbf,ARV 88623,regional,Stuttgart Hbf → Nürnberg Hbf,0,0,0
+2026-12-20,23:21,23,So,8000068,Darmstadt Hbf,HLB 52935,regional,Wiesbaden Hbf → Darmstadt Hbf,28,0,1
 2026-12-20,23:21,23,So,8000068,Darmstadt Hbf,HLB 98730,regional,Wiesbaden Hbf → Darmstadt Hbf,0,0,0
-2026-12-20,23:21,23,So,8000085,Düsseldorf Hbf,S 33149,regional,Bergisch Gladbach → Düsseldorf Flughafen Terminal,-1,0,0
+2026-12-20,23:21,23,So,8000085,Düsseldorf Hbf,S 33149,regional,Bergisch Gladbach → Düsseldorf Flughafen Terminal,0,0,0
 2026-12-20,23:21,23,So,8000244,Mannheim Hbf,RE 4587,regional,Frankfurt(Main)Hbf → Mannheim Hbf,-1,0,0
 2026-12-20,23:21,23,So,8005556,Siegburg/Bonn,ICE 1220,fern,Landeck-Zams → Köln Hbf,0,0,0
 2026-12-20,23:22,23,So,8000068,Darmstadt Hbf,RB 15336,regional,Heidelberg Hbf → Frankfurt(Main)Hbf,2,0,0
+2026-12-20,23:22,23,So,8000156,Heidelberg Hbf,S 38377,regional,Schifferstadt → Karlsruhe Hbf,6,0,0
 2026-12-20,23:22,23,So,8000191,Karlsruhe Hbf,IC 60470,fern,Zürich HB → Hamburg-Altona,-3,0,0
 2026-12-20,23:22,23,So,8000191,Karlsruhe Hbf,NJ 470,fern,Zürich HB → Hamburg-Altona,-3,0,0
+2026-12-20,23:22,23,So,8000207,Köln Hbf,RB 10836,regional,Koblenz Hbf → Mönchengladbach Hbf,46,0,1
 2026-12-20,23:22,23,So,8000284,Nürnberg Hbf,ICE 1107,fern,Berlin Gesundbrunnen → München Hbf,2,0,0
+2026-12-20,23:22,23,So,8070003,Frankfurt(M) Flughafen Fernbf,ICE 522,fern,München Hbf → Köln Hbf,32,0,1
+2026-12-20,23:23,23,So,8000044,Bonn Hbf,IC 2444,fern,Hannover Hbf → Koblenz Hbf,12,0,0
+2026-12-20,23:23,23,So,8000085,Düsseldorf Hbf,S 31190,regional,Dortmund Hbf → Solingen Hbf,8,0,0
 2026-12-20,23:23,23,So,8000206,Koblenz Hbf,RB 10837,regional,Mönchengladbach Hbf → Koblenz Hbf,0,0,0
 2026-12-20,23:23,23,So,8000207,Köln Hbf,FLX 1340,regional,Hamburg Hbf → Köln Hbf,3,0,0
 2026-12-20,23:23,23,So,8000207,Köln Hbf,RB 10578,regional,Köln Hansaring → Gummersbach,0,0,0
 2026-12-20,23:23,23,So,8000207,Köln Hbf,S 31640,regional,Essen Hbf → Köln-Nippes,3,0,0
+2026-12-20,23:23,23,So,8000244,Mannheim Hbf,RE 19216,regional,Heilbronn Hbf → Mannheim Hbf,29,0,1
+2026-12-20,23:23,23,So,8000274,Neuss Hbf,NX 89738,regional,Minden(Westf) → Köln/Bonn Flughafen,20,0,1
 2026-12-20,23:24,23,So,8000207,Köln Hbf,NX 17378,regional,Bonn-Mehlem → Solingen Hbf,-2,0,0
 2026-12-20,23:24,23,So,8000244,Mannheim Hbf,S 38661,regional,Mainz Hbf → Mannheim Hbf,2,0,0
+2026-12-20,23:24,23,So,8000274,Neuss Hbf,S 33156,regional,Düsseldorf Flughafen Terminal → Bergisch Gladbach,15,0,0
+2026-12-20,23:24,23,So,8000284,Nürnberg Hbf,RE 3094,regional,Bayreuth Hbf → Nürnberg Hbf,6,0,0
+2026-12-20,23:24,23,So,8000284,Nürnberg Hbf,RE 3486,regional,Neustadt(Waldnaab) → Nürnberg Hbf,6,0,0
+2026-12-20,23:24,23,So,8000284,Nürnberg Hbf,RE 3586,regional,Regensburg Hbf → Nürnberg Hbf,6,0,0
+2026-12-20,23:24,23,So,8000284,Nürnberg Hbf,RE 4894,regional,Hof Hbf → Nürnberg Hbf,6,0,0
+2026-12-20,23:25,23,So,8000044,Bonn Hbf,TR 25445,regional,Köln/Bonn Flughafen → Koblenz Hbf,7,0,0
+2026-12-20,23:25,23,So,8000068,Darmstadt Hbf,RB 15339,regional,Frankfurt(Main)Hbf → Heidelberg Hbf,6,0,0
+2026-12-20,23:25,23,So,8000085,Düsseldorf Hbf,ICE 619,fern,Hamburg-Altona → München Hbf,7,0,0
 2026-12-20,23:25,23,So,8000105,Frankfurt(Main)Hbf,HLB 24637,regional,Gießen → Frankfurt(Main)Hbf,-1,0,0
 2026-12-20,23:25,23,So,8000105,Frankfurt(Main)Hbf,RE 4684,regional,Mannheim Hbf → Frankfurt(Main)Hbf,0,0,0
 2026-12-20,23:25,23,So,8000191,Karlsruhe Hbf,ARV 19038,regional,Mühlacker → Karlsruhe Hbf,2,0,0
 2026-12-20,23:25,23,So,8000240,Mainz Hbf,S 35876,regional,Offenbach(Main)Ost → Wiesbaden Hbf,1,0,0
+2026-12-20,23:25,23,So,8000244,Mannheim Hbf,ICE 617,fern,Hamburg-Altona → Stuttgart Hbf,23,0,1
+2026-12-20,23:25,23,So,8000284,Nürnberg Hbf,ICE 685,fern,Hamburg Dammtor → München Hbf,7,0,0
 2026-12-20,23:26,23,So,8000068,Darmstadt Hbf,S 36675,regional,Bad Vilbel → Darmstadt Hbf,0,0,0
+2026-12-20,23:26,23,So,8000105,Frankfurt(Main)Hbf,S 35579,regional,Friedrichsdorf(Taunus) → Frankfurt(Main)Hbf,2,0,0
 2026-12-20,23:26,23,So,8000150,Hanau Hbf,HLB 24389,regional,Rüsselsheim Opelwerk → Aschaffenburg Hbf,0,0,0
-2026-12-20,23:26,23,So,8000284,Nürnberg Hbf,S 39678,regional,Altdorf(b Nürnberg) → Roth,-1,0,0
+2026-12-20,23:26,23,So,8000207,Köln Hbf,RB 10288,regional,Köln Messe/Deutz → Bedburg(Erft),3,0,0
+2026-12-20,23:26,23,So,8000274,Neuss Hbf,S 31838,regional,Hagen Hbf → Mönchengladbach Hbf,32,0,1
+2026-12-20,23:26,23,So,8000284,Nürnberg Hbf,S 39678,regional,Altdorf(b Nürnberg) → Roth,0,0,0
 2026-12-20,23:26,23,So,8001844,Erlangen,RE 4956,regional,Nürnberg Hbf → Sonneberg(Thür)Hbf,1,0,0
 2026-12-20,23:27,23,So,8000156,Heidelberg Hbf,S 38774,regional,Eppingen → Heidelberg Hbf,0,0,0
+2026-12-20,23:28,23,So,8000085,Düsseldorf Hbf,S 31647,regional,Köln-Nippes → Essen Hbf,1,0,0
+2026-12-20,23:28,23,So,8000085,Düsseldorf Hbf,S 31841,regional,Mönchengladbach Hbf → Hagen Hbf,18,0,0
+2026-12-20,23:28,23,So,8000207,Köln Hbf,NX 28538,regional,Koblenz Hbf → Köln Messe/Deutz,0,0,0
+2026-12-20,23:28,23,So,8000240,Mainz Hbf,vlx 29549,regional,Bad Kreuznach → Mainz Hbf,4,0,0
+2026-12-20,23:28,23,So,8000284,Nürnberg Hbf,S 39681,regional,Roth → Altdorf(b Nürnberg),0,0,0
+2026-12-20,23:28,23,So,8070003,Frankfurt(M) Flughafen Fernbf,ICE 319,fern,Bruxelles Midi → Frankfurt(Main)Hbf,8,0,0
+2026-12-20,23:29,23,So,8000085,Düsseldorf Hbf,NX 26438,regional,Dortmund Hbf → Aachen Hbf,11,0,0
+2026-12-20,23:29,23,So,8000150,Hanau Hbf,S 35977,regional,Wiesbaden Hbf → Hanau Hbf,2,0,0
+2026-12-20,23:29,23,So,8000207,Köln Hbf,RB 10285,regional,Bedburg(Erft) → Köln Messe/Deutz,1,0,0
+2026-12-20,23:29,23,So,8000207,Köln Hbf,S 33279,regional,Siegburg/Bonn → Köln-Ehrenfeld,0,0,0
+2026-12-20,23:29,23,So,8000260,Würzburg Hbf,ARV 19092,regional,Stuttgart Hbf → Würzburg Hbf,5,0,0
+2026-12-20,23:29,23,So,8070003,Frankfurt(M) Flughafen Fernbf,ICE 672,fern,Frankfurt(Main)Hbf → Berlin Ostbahnhof,6,0,0
+2026-12-20,23:30,23,So,8000025,Bamberg,RE 4797,regional,Würzburg Hbf → Bamberg,3,0,0
+2026-12-20,23:30,23,So,8000085,Düsseldorf Hbf,S 31644,regional,Essen Hbf → Köln-Nippes,6,0,0
+2026-12-20,23:30,23,So,8000207,Köln Hbf,S 33278,regional,Köln-Ehrenfeld → Siegburg/Bonn,0,0,0
+2026-12-20,23:30,23,So,8000240,Mainz Hbf,S 35881,regional,Wiesbaden Hbf → Frankfurt(Main)Hbf,5,0,0
+2026-12-20,23:30,23,So,8000244,Mannheim Hbf,S 38262,regional,Heidelberg Hbf → Kaiserslautern Hbf,10,0,0
+2026-12-20,23:30,23,So,8000244,Mannheim Hbf,S 38470,regional,Osterburken → Germersheim,10,0,0
+2026-12-20,23:31,23,So,8000044,Bonn Hbf,TR 25444,regional,Mainz Hbf → Köln/Bonn Flughafen,3,0,0
+2026-12-20,23:31,23,So,8000244,Mannheim Hbf,RE 4132,regional,Trier Hbf → Mannheim Hbf,12,0,0
+2026-12-20,23:32,23,So,8000025,Bamberg,ag 84439,regional,Ebern → Bamberg,2,0,0
+2026-12-20,23:32,23,So,8000105,Frankfurt(Main)Hbf,RE 4541,regional,Hanau Hbf → Frankfurt(Main)Hbf,5,0,0
+2026-12-20,23:32,23,So,8000191,Karlsruhe Hbf,AVG 85173,regional,Menzingen(Baden) → Karlsruhe Hbf,-1,0,0
+2026-12-20,23:32,23,So,8000191,Karlsruhe Hbf,AVG 85273,regional,Odenheim Bf → Karlsruhe Hbf,-1,0,0
+2026-12-20,23:32,23,So,8000206,Koblenz Hbf,TR 25443,regional,Köln Messe/Deutz → Koblenz Hbf,0,0,0
+2026-12-20,23:32,23,So,8000274,Neuss Hbf,S 33151,regional,Bergisch Gladbach → Düsseldorf Flughafen Terminal,4,0,0
+2026-12-20,23:32,23,So,8005556,Siegburg/Bonn,S 33276,regional,Köln-Ehrenfeld → Siegburg/Bonn,0,0,0
+2026-12-20,23:33,23,So,8000207,Köln Hbf,ICE 542,fern,Berlin Ostbahnhof → Köln Hbf,21,0,1
+2026-12-20,23:33,23,So,8000207,Köln Hbf,NX 17379,regional,Solingen Hbf → Bonn-Mehlem,0,0,0
+2026-12-20,23:33,23,So,8000240,Mainz Hbf,vlx 29588,regional,Frankfurt(Main)Hbf → Bad Kreuznach,-1,0,0
+2026-12-20,23:33,23,So,8000260,Würzburg Hbf,RE 4633,regional,Frankfurt(Main)Hbf → Würzburg Hbf,7,0,0
+2026-12-20,23:33,23,So,8000274,Neuss Hbf,NX 89743,regional,Köln/Bonn Flughafen → Dortmund Hbf,14,0,0
+2026-12-20,23:34,23,So,8000105,Frankfurt(Main)Hbf,S 35780,regional,Riedstadt-Goddelau → Frankfurt(Main)Hbf,-1,0,0
+2026-12-20,23:34,23,So,8000244,Mannheim Hbf,ICE 77,fern,Hamburg Dammtor → Karlsruhe Hbf,55,0,1
+2026-12-20,23:35,23,So,8000085,Düsseldorf Hbf,ICE 100,fern,Interlaken Ost → Dortmund Hbf,3,0,0
 2026-12-20,23:35,23,So,8000085,Düsseldorf Hbf,R 77279,regional,Kaarster See → Düsseldorf Hbf,12,1,1
+2026-12-20,23:35,23,So,8000085,Düsseldorf Hbf,S 31199,regional,Solingen Hbf → Dortmund Hbf,0,0,0
+2026-12-20,23:35,23,So,8000207,Köln Hbf,RB 10841,regional,Mönchengladbach Hbf → Linz(Rhein),2,0,0
+2026-12-20,23:35,23,So,8000284,Nürnberg Hbf,S 39491,regional,Ansbach → Nürnberg Hbf,4,0,0
+2026-12-20,23:36,23,So,8000085,Düsseldorf Hbf,S 33158,regional,Düsseldorf Flughafen Terminal → Bergisch Gladbach,4,0,0
+2026-12-20,23:36,23,So,8000107,Freiburg(Breisgau) Hbf,RB 17139,regional,Riegel-Malterdingen → Basel Bad Bf,0,0,0
+2026-12-20,23:36,23,So,8000150,Hanau Hbf,VIA 25139,regional,Frankfurt(Main)Hbf → Groß-Umstadt Wiebelsbach,2,0,0
+2026-12-20,23:36,23,So,8000191,Karlsruhe Hbf,IC 60402,fern,Zürich HB → Amsterdam Centraal,-2,0,0
+2026-12-20,23:36,23,So,8000191,Karlsruhe Hbf,NJ 402,fern,Zürich HB → Amsterdam Centraal,-2,0,0
+2026-12-20,23:36,23,So,8000206,Koblenz Hbf,RB 12147,regional,Trier Hbf → Koblenz Hbf,12,0,0
+2026-12-20,23:36,23,So,8000207,Köln Hbf,RB 10573,regional,Lüdenscheid → Köln Hansaring,4,0,0
+2026-12-20,23:36,23,So,8000207,Köln Hbf,RE 10936,regional,Köln Messe/Deutz → Aachen Hbf,3,0,0
+2026-12-20,23:36,23,So,8000207,Köln Hbf,S 31651,regional,Köln-Nippes → Essen Hbf,0,0,0
+2026-12-20,23:36,23,So,8000244,Mannheim Hbf,S 38413,regional,Germersheim → Heidelberg Hbf,3,0,0
+2026-12-20,23:36,23,So,8070003,Frankfurt(M) Flughafen Fernbf,ICE 2828,fern,Frankfurt(Main)Hbf → Hamburg-Altona,31,0,1
+2026-12-20,23:36,23,So,8070003,Frankfurt(M) Flughafen Fernbf,ICE 920,fern,Frankfurt(Main)Hbf → Hamburg-Altona,31,0,1
+2026-12-20,23:37,23,So,8000025,Bamberg,RE 4997,regional,Saalfeld(Saale) → Nürnberg Hbf,1,0,0
+2026-12-20,23:37,23,So,8000044,Bonn Hbf,ICE 552,fern,Berlin Ostbahnhof → Koblenz Hbf,3,0,0
+2026-12-20,23:37,23,So,8000284,Nürnberg Hbf,S 39216,regional,Lauf(links Pegnitz) → Bamberg,0,0,0
+2026-12-20,23:37,23,So,8001844,Erlangen,ICE 607,fern,Hamburg-Altona → Nürnberg Hbf,8,0,0
+2026-12-20,23:38,23,So,8000085,Düsseldorf Hbf,NX 26838,regional,Hamm(Westf)Hbf → Aachen Hbf,0,0,0
+2026-12-20,23:38,23,So,8000206,Koblenz Hbf,RE 10635,regional,Rommerskirchen → Koblenz Hbf,6,0,0
+2026-12-20,23:38,23,So,8000284,Nürnberg Hbf,S 39219,regional,Erlangen → Hartmannshof,2,0,0
+2026-12-20,23:39,23,So,8000105,Frankfurt(Main)Hbf,HLB 15021,regional,Kassel Hbf → Frankfurt(Main)Hbf,0,0,0
+2026-12-20,23:39,23,So,8000105,Frankfurt(Main)Hbf,HLB 15121,regional,Siegen Hbf → Frankfurt(Main)Hbf,0,0,0
+2026-12-20,23:39,23,So,8000156,Heidelberg Hbf,RB 15337,regional,Frankfurt(Main)Hbf → Heidelberg Hbf,0,0,0
+2026-12-20,23:39,23,So,8000207,Köln Hbf,RE 10036,regional,Trier Hbf → Köln Messe/Deutz,0,0,0
+2026-12-20,23:39,23,So,8000207,Köln Hbf,S 32053,regional,Bonn-Beuel → Düren,4,0,0
+2026-12-20,23:40,23,So,8000105,Frankfurt(Main)Hbf,RE 4586,regional,Mannheim Hbf → Frankfurt(Main)Hbf,-1,0,0
+2026-12-20,23:40,23,So,8000191,Karlsruhe Hbf,RB 12425,regional,Neustadt(Weinstr)Hbf → Karlsruhe Hbf,-2,0,0
+2026-12-20,23:40,23,So,8000207,Köln Hbf,ICE 1220,fern,Landeck-Zams → Köln Hbf,-2,0,0
+2026-12-20,23:40,23,So,8000207,Köln Hbf,ICE 524,fern,München Hbf → Köln Hbf,0,0,0
+2026-12-20,23:40,23,So,8000207,Köln Hbf,S 32048,regional,Düren → Siegburg/Bonn,0,0,0
+2026-12-20,23:41,23,So,8000156,Heidelberg Hbf,S 38260,regional,Karlsruhe Hbf → Neustadt(Weinstr)Hbf,1,0,0
+2026-12-20,23:41,23,So,8000274,Neuss Hbf,R 77285,regional,Düsseldorf Hbf → Kaarster See,33,0,1
+2026-12-20,23:42,23,So,8000105,Frankfurt(Main)Hbf,ICE 319,fern,Bruxelles Midi → Frankfurt(Main)Hbf,7,0,0
+2026-12-20,23:42,23,So,8000105,Frankfurt(Main)Hbf,S 35281,regional,Frankfurt-Höchst → Frankfurt(Main)Hbf,-1,0,0
+2026-12-20,23:42,23,So,8000206,Koblenz Hbf,NX 28535,regional,Wesel → Koblenz Hbf,-2,0,0
+2026-12-20,23:43,23,So,8000191,Karlsruhe Hbf,RE 15999,regional,Mannheim Hbf → Karlsruhe Hbf,4,0,0
+2026-12-20,23:43,23,So,8000207,Köln Hbf,RB 10437,regional,Köln Messe/Deutz → Euskirchen,3,0,0
+2026-12-20,23:43,23,So,8000207,Köln Hbf,S 33155,regional,Bergisch Gladbach → Düsseldorf Flughafen Terminal,3,0,0
+2026-12-20,23:43,23,So,8000244,Mannheim Hbf,RE 4685,regional,Frankfurt(Main)Hbf → Mannheim Hbf,1,0,0
+2026-12-20,23:44,23,So,8000085,Düsseldorf Hbf,Bus 2224,regional,Wuppertal Hbf → Düsseldorf Hbf,0,0,0
+2026-12-20,23:44,23,So,8000105,Frankfurt(Main)Hbf,S 35879,regional,Wiesbaden Hbf → Frankfurt(Main)Hbf,3,0,0
+2026-12-20,23:44,23,So,8000207,Köln Hbf,NX 26841,regional,Aachen Hbf → Dortmund Hbf,0,0,0
+2026-12-20,23:44,23,So,8000260,Würzburg Hbf,ICE 1021,fern,Dortmund Hbf → Nürnberg Hbf,3,0,0
+2026-12-20,23:44,23,So,8000260,Würzburg Hbf,ICE 2811,fern,Dortmund Hbf → Nürnberg Hbf,3,0,0
+2026-12-20,23:44,23,So,8000260,Würzburg Hbf,ICE 2837,fern,Dortmund Hbf → Nürnberg Hbf,3,0,0
+2026-12-20,23:44,23,So,8000274,Neuss Hbf,NX 26438,regional,Dortmund Hbf → Aachen Hbf,18,0,0
+2026-12-20,23:46,23,So,8000025,Bamberg,S 39212,regional,Hersbruck(l Pegnitz) → Bamberg,1,0,0
+2026-12-20,23:46,23,So,8000085,Düsseldorf Hbf,NX 89743,regional,Köln/Bonn Flughafen → Dortmund Hbf,14,0,0
+2026-12-20,23:46,23,So,8000150,Hanau Hbf,RE 4542,regional,Frankfurt(Main)Hbf → Hanau Hbf,0,0,0
+2026-12-20,23:46,23,So,8000207,Köln Hbf,IC 60403,fern,Amsterdam Centraal → Zürich HB,95,0,1
+2026-12-20,23:46,23,So,8000207,Köln Hbf,NJ 403,fern,Amsterdam Centraal → Zürich HB,95,0,1
+2026-12-20,23:46,23,So,8000207,Köln Hbf,S 33154,regional,Düsseldorf Flughafen Terminal → Bergisch Gladbach,3,0,0
+2026-12-20,23:47,23,So,8000105,Frankfurt(Main)Hbf,RB 15336,regional,Heidelberg Hbf → Frankfurt(Main)Hbf,2,0,0
+2026-12-20,23:47,23,So,8000105,Frankfurt(Main)Hbf,RE 4634,regional,Würzburg Hbf → Frankfurt(Main)Hbf,0,0,0
+2026-12-20,23:47,23,So,8000191,Karlsruhe Hbf,RB 15854,regional,Heilbronn Hbf → Karlsruhe Hbf,3,0,0
+2026-12-20,23:47,23,So,8000191,Karlsruhe Hbf,RE 15909,regional,Freudenstadt Hbf → Karlsruhe Hbf,-3,0,0
+2026-12-20,23:47,23,So,8000191,Karlsruhe Hbf,RE 17046,regional,Rastatt → Karlsruhe Hbf,3,0,0
+2026-12-20,23:47,23,So,8000284,Nürnberg Hbf,ag 84112,regional,Regensburg Hbf → Nürnberg Hbf,-1,0,0
+2026-12-20,23:47,23,So,8001844,Erlangen,S 39214,regional,Hartmannshof → Erlangen,1,0,0
+2026-12-20,23:48,23,So,8000107,Freiburg(Breisgau) Hbf,S 9974,regional,Kirchzarten → Freiburg(Breisgau) Hbf,-1,0,0
+2026-12-20,23:48,23,So,8000191,Karlsruhe Hbf,S 38939,regional,Groß-Rohrheim → Karlsruhe Hbf,-1,0,0
+2026-12-20,23:48,23,So,8000240,Mainz Hbf,HLB 24539,regional,Wiesbaden Hbf → Darmstadt Hbf,-1,0,0
+2026-12-20,23:48,23,So,8000284,Nürnberg Hbf,S 39683,regional,Roth → Nürnberg Hbf,1,0,0
+2026-12-20,23:48,23,So,8001844,Erlangen,S 39221,regional,Bamberg → Lauf(links Pegnitz),0,0,0
+2026-12-20,23:49,23,So,8000085,Düsseldorf Hbf,ICE 1541,fern,Köln Hbf → Berlin Ostbahnhof,117,1,1
+2026-12-20,23:49,23,So,8000085,Düsseldorf Hbf,ICE 2841,fern,Köln Hbf → Berlin Ostbahnhof,117,1,1
+2026-12-20,23:49,23,So,8000207,Köln Hbf,ICE 619,fern,Hamburg-Altona → München Hbf,8,0,0
+2026-12-20,23:50,23,So,8000044,Bonn Hbf,S 31971,regional,Euskirchen → Bonn Hbf,0,0,0
+2026-12-20,23:50,23,So,8000156,Heidelberg Hbf,RE 15998,regional,Karlsruhe Hbf → Mannheim Hbf,3,0,0
+2026-12-20,23:51,23,So,8000044,Bonn Hbf,NX 17382,regional,Bonn-Mehlem → Köln Messe/Deutz,3,0,0
+2026-12-20,23:51,23,So,8000085,Düsseldorf Hbf,S 33151,regional,Bergisch Gladbach → Düsseldorf Flughafen Terminal,2,0,0
+2026-12-20,23:51,23,So,8000206,Koblenz Hbf,RB 12994,regional,Limburg(Lahn) → Koblenz Hbf,-2,0,0
+2026-12-20,23:51,23,So,8000244,Mannheim Hbf,S 38941,regional,Groß-Rohrheim → Karlsruhe Hbf,15,0,0
+2026-12-20,23:51,23,So,8000274,Neuss Hbf,NX 17440,regional,Krefeld Hbf → Köln Messe/Deutz,3,0,0
+2026-12-20,23:51,23,So,8000274,Neuss Hbf,VIA 56636,regional,Grevenbroich → Neuss Hbf,1,0,0
+2026-12-20,23:51,23,So,8000284,Nürnberg Hbf,RB 58552,regional,Neuhaus(Pegnitz) → Nürnberg Hbf,0,0,0
+2026-12-20,23:51,23,So,8070003,Frankfurt(M) Flughafen Fernbf,HLB 24391,regional,Rüsselsheim Opelwerk → Hanau Hbf,-1,0,0
+2026-12-20,23:52,23,So,8000025,Bamberg,RE 4956,regional,Nürnberg Hbf → Sonneberg(Thür)Hbf,1,0,0
+2026-12-20,23:52,23,So,8070003,Frankfurt(M) Flughafen Fernbf,ICE 510,fern,München Hbf → Köln Hbf,35,0,1
+2026-12-20,23:53,23,So,8000085,Düsseldorf Hbf,RE 10236,regional,Herne-Wanne-Eickel Hbf → Düsseldorf Hbf,19,0,0
+2026-12-20,23:53,23,So,8000085,Düsseldorf Hbf,S 31192,regional,Dortmund Hbf → Solingen Hbf,4,0,0
+2026-12-20,23:53,23,So,8000207,Köln Hbf,NX 89738,regional,Minden(Westf) → Köln/Bonn Flughafen,20,0,1
+2026-12-20,23:53,23,So,8000207,Köln Hbf,RB 10580,regional,Köln Hansaring → Gummersbach,0,0,0
+2026-12-20,23:53,23,So,8000207,Köln Hbf,RE 10638,regional,Koblenz Hbf → Köln Hbf,7,0,0
+2026-12-20,23:53,23,So,8000207,Köln Hbf,S 31642,regional,Essen Hbf → Köln-Nippes,0,0,0
+2026-12-20,23:53,23,So,8000207,Köln Hbf,TR 25447,regional,Köln/Bonn Flughafen → Koblenz Hbf,4,0,0
+2026-12-20,23:53,23,So,8000240,Mainz Hbf,S 38686,regional,Mannheim Hbf → Mainz Hbf,4,0,0
+2026-12-20,23:53,23,So,8000240,Mainz Hbf,vlx 29281,regional,Alzey → Mainz Hbf,5,0,0
+2026-12-20,23:53,23,So,8000284,Nürnberg Hbf,ICE 607,fern,Hamburg-Altona → Nürnberg Hbf,8,0,0
+2026-12-20,23:54,23,So,8000085,Düsseldorf Hbf,RRB 21473,regional,Kleve → Düsseldorf Hbf,1,0,0
+2026-12-20,23:54,23,So,8000107,Freiburg(Breisgau) Hbf,SWE 88381,regional,Elzach → Freiburg(Breisgau) Hbf,-1,0,0
+2026-12-20,23:54,23,So,8000156,Heidelberg Hbf,S 38413,regional,Germersheim → Heidelberg Hbf,2,0,0
+2026-12-20,23:54,23,So,8000274,Neuss Hbf,S 33158,regional,Düsseldorf Flughafen Terminal → Bergisch Gladbach,12,0,0
+2026-12-20,23:55,23,So,8000150,Hanau Hbf,HLB 24975,regional,Friedberg(Hess) → Hanau Hbf,1,0,0
+2026-12-20,23:56,23,So,8000105,Frankfurt(Main)Hbf,S 35581,regional,Friedrichsdorf(Taunus) → Frankfurt(Main)Hbf,1,0,0
+2026-12-20,23:56,23,So,8000206,Koblenz Hbf,RE 4137,regional,Saarbrücken Hbf → Koblenz Hbf,10,0,0
+2026-12-20,23:56,23,So,8000274,Neuss Hbf,RE 20097,regional,Venlo → Düsseldorf Hbf,0,0,0
+2026-12-20,23:57,23,So,8000068,Darmstadt Hbf,S 36677,regional,Bad Vilbel → Darmstadt Hbf,4,0,0
+2026-12-20,23:57,23,So,8000150,Hanau Hbf,RE 4637,regional,Frankfurt(Main)Hbf → Gemünden(Main),1,0,0
+2026-12-20,23:57,23,So,8000260,Würzburg Hbf,RB 57988,regional,Lauda → Würzburg Hbf,1,0,0
+2026-12-20,23:58,23,So,8000085,Düsseldorf Hbf,S 31649,regional,Köln-Nippes → Essen Hbf,0,0,0
+2026-12-20,23:58,23,So,8000105,Frankfurt(Main)Hbf,RB 15285,regional,Limburg(Lahn) → Frankfurt(Main)Hbf,3,0,0
+2026-12-20,23:58,23,So,8000240,Mainz Hbf,S 35878,regional,Frankfurt(Main)Hbf → Wiesbaden Hbf,0,0,0
+2026-12-20,23:59,23,So,8000207,Köln Hbf,S 33281,regional,Siegburg/Bonn → Köln-Ehrenfeld,1,0,0
+2026-12-20,23:59,23,So,8000240,Mainz Hbf,ICE 2828,fern,Frankfurt(Main)Hbf → Hamburg-Altona,26,0,1
+2026-12-20,23:59,23,So,8000240,Mainz Hbf,ICE 920,fern,Frankfurt(Main)Hbf → Hamburg-Altona,26,0,1
+2026-12-20,23:59,23,So,8000244,Mannheim Hbf,S 38260,regional,Karlsruhe Hbf → Neustadt(Weinstr)Hbf,2,0,0
+2026-12-20,23:59,23,So,8000284,Nürnberg Hbf,RE 58239,regional,Würzburg Hbf → Nürnberg Hbf,0,0,0
+2026-12-20,23:59,23,So,8005556,Siegburg/Bonn,S 33278,regional,Köln-Ehrenfeld → Siegburg/Bonn,1,0,0
+2026-12-21,00:00,0,Mo,8000085,Düsseldorf Hbf,S 31646,regional,Essen Hbf → Köln-Nippes,1,0,0
+2026-12-21,00:00,0,Mo,8000107,Freiburg(Breisgau) Hbf,RE 5338,regional,Basel Bad Bf → Emmendingen,10,0,0
+2026-12-21,00:00,0,Mo,8000191,Karlsruhe Hbf,ICE 77,fern,Hamburg Dammtor → Karlsruhe Hbf,50,0,1
+2026-12-21,00:00,0,Mo,8000207,Köln Hbf,RE 10639,regional,Rommerskirchen → Linz(Rhein),3,0,0
+2026-12-21,00:00,0,Mo,8000207,Köln Hbf,S 33280,regional,Köln-Ehrenfeld → Siegburg/Bonn,0,0,0
+2026-12-21,00:00,0,Mo,8000240,Mainz Hbf,S 35883,regional,Wiesbaden Hbf → Frankfurt(Main)Hbf,2,0,0
+2026-12-21,00:01,0,Mo,8000105,Frankfurt(Main)Hbf,RB 15638,regional,Dieburg → Frankfurt(Main)Hbf,1,0,0
+2026-12-21,00:01,0,Mo,8001844,Erlangen,RE 4997,regional,Saalfeld(Saale) → Nürnberg Hbf,0,0,0
+2026-12-21,00:02,0,Mo,8000105,Frankfurt(Main)Hbf,ICE 520,fern,München Hbf → Frankfurt(Main)Hbf,2,0,0
+2026-12-21,00:02,0,Mo,8000207,Köln Hbf,NX 89745,regional,Köln/Bonn Flughafen → Dortmund Hbf,0,0,0
+2026-12-21,00:02,0,Mo,8000207,Köln Hbf,TR 25444,regional,Mainz Hbf → Köln/Bonn Flughafen,3,0,0
+2026-12-21,00:02,0,Mo,8000244,Mannheim Hbf,ICE 677,fern,Berlin Hbf → Karlsruhe Hbf,21,0,1
+2026-12-21,00:02,0,Mo,8000274,Neuss Hbf,S 33153,regional,Bergisch Gladbach → Düsseldorf Hbf,4,0,0
+2026-12-21,00:03,0,Mo,8000107,Freiburg(Breisgau) Hbf,S 9971,regional,Breisach → Freiburg(Breisgau) Hbf,0,0,0
+2026-12-21,00:03,0,Mo,8000206,Koblenz Hbf,IC 2444,fern,Hannover Hbf → Koblenz Hbf,13,0,0
+2026-12-21,00:04,0,Mo,8000105,Frankfurt(Main)Hbf,S 35782,regional,Riedstadt-Goddelau → Frankfurt(Main)Hbf,-1,0,0
+2026-12-21,00:04,0,Mo,8000150,Hanau Hbf,ICE 672,fern,Frankfurt(Main)Hbf → Berlin Ostbahnhof,11,0,0
+2026-12-21,00:05,0,Mo,8000044,Bonn Hbf,NX 17379,regional,Solingen Hbf → Bonn-Mehlem,0,0,0
+2026-12-21,00:05,0,Mo,8000085,Düsseldorf Hbf,NX 89740,regional,Minden(Westf) → Düsseldorf Hbf,11,0,0
+2026-12-21,00:05,0,Mo,8000105,Frankfurt(Main)Hbf,VIA 25037,regional,Neuwied → Frankfurt(Main)Hbf,-1,0,0
+2026-12-21,00:05,0,Mo,8000156,Heidelberg Hbf,S 38264,regional,Osterburken → Ludwigshafen(Rh)Hbf,5,0,0
+2026-12-21,00:05,0,Mo,8000207,Köln Hbf,NX 17381,regional,Wuppertal-Oberbarmen → Köln Hbf,2,0,0
+2026-12-21,00:05,0,Mo,8000244,Mannheim Hbf,S 38676,regional,Karlsruhe Hbf → Mannheim Hbf,6,0,0
+2026-12-21,00:05,0,Mo,8000274,Neuss Hbf,VIA 56639,regional,Düsseldorf Hbf → Grevenbroich,15,0,0
+2026-12-21,00:06,0,Mo,8000085,Düsseldorf Hbf,S 33160,regional,Düsseldorf Flughafen Terminal → Bergisch Gladbach,0,0,0
+2026-12-21,00:06,0,Mo,8000207,Köln Hbf,RB 10575,regional,Engelskirchen → Köln Hansaring,0,0,0
+2026-12-21,00:06,0,Mo,8000207,Köln Hbf,S 31653,regional,Köln-Nippes → Düsseldorf Hbf,0,0,0
+2026-12-21,00:06,0,Mo,8000244,Mannheim Hbf,RE 15998,regional,Karlsruhe Hbf → Mannheim Hbf,-1,0,0
+2026-12-21,00:06,0,Mo,8000274,Neuss Hbf,NX 17447,regional,Köln Hbf → Krefeld Hbf,6,0,0
+2026-12-21,00:06,0,Mo,8000284,Nürnberg Hbf,S 39680,regional,Altdorf(b Nürnberg) → Roth,-1,0,0
+2026-12-21,00:07,0,Mo,8000206,Koblenz Hbf,VIA 25034,regional,Frankfurt(Main)Hbf → Koblenz Hbf,1,0,0
+2026-12-21,00:07,0,Mo,8001844,Erlangen,S 39216,regional,Lauf(links Pegnitz) → Bamberg,1,0,0
+2026-12-21,00:08,0,Mo,8000085,Düsseldorf Hbf,ICE 842,fern,Berlin Ostbahnhof → Köln Hbf,43,0,1
+2026-12-21,00:08,0,Mo,8000240,Mainz Hbf,NJ 40421,fern,Amsterdam Centraal → Wien Hbf,23,0,1
+2026-12-21,00:08,0,Mo,8000240,Mainz Hbf,NJ 421,fern,Amsterdam Centraal → Innsbruck Hbf,23,0,1
+2026-12-21,00:08,0,Mo,8000244,Mannheim Hbf,S 38690,regional,Schwetzingen → Mannheim Hbf,6,0,0
+2026-12-21,00:08,0,Mo,8005556,Siegburg/Bonn,ICE 619,fern,Hamburg-Altona → München Hbf,7,0,0
+2026-12-21,00:09,0,Mo,8000085,Düsseldorf Hbf,RE 20097,regional,Venlo → Düsseldorf Hbf,8,0,0
+2026-12-21,00:09,0,Mo,8000150,Hanau Hbf,RB 15544,regional,Frankfurt(Main)Hbf → Hanau Hbf,3,0,0
+2026-12-21,00:09,0,Mo,8000207,Köln Hbf,S 32055,regional,Siegburg/Bonn → Sindorf,0,0,0
+2026-12-21,00:09,0,Mo,8000244,Mannheim Hbf,S 38265,regional,Bruchsal → Mosbach(Baden),1,0,0
+2026-12-21,00:09,0,Mo,8000244,Mannheim Hbf,S 38383,regional,Schifferstadt → Karlsruhe Hbf,1,0,0
+2026-12-21,00:10,0,Mo,8000085,Düsseldorf Hbf,S 31840,regional,Hagen Hbf → Mönchengladbach Hbf,9,0,0
+2026-12-21,00:10,0,Mo,8000105,Frankfurt(Main)Hbf,RB 21576,regional,Königstein(Taunus) → Frankfurt(Main)Hbf,0,0,0
+2026-12-21,00:10,0,Mo,8000207,Köln Hbf,S 32050,regional,Sindorf → Bonn-Beuel,0,0,0
+2026-12-21,00:11,0,Mo,8000156,Heidelberg Hbf,S 38412,regional,Bruchsal → Ludwigshafen(Rh)Hbf,3,0,0
+2026-12-21,00:11,0,Mo,8000207,Köln Hbf,NX 26838,regional,Hamm(Westf)Hbf → Aachen Hbf,2,0,0
+2026-12-21,00:11,0,Mo,8000274,Neuss Hbf,S 31843,regional,Mönchengladbach Hbf → Hagen Hbf,0,0,0
+2026-12-21,00:11,0,Mo,8000284,Nürnberg Hbf,ICE 1080,fern,München Hbf → Hamburg-Altona,1,0,0
+2026-12-21,00:11,0,Mo,8005556,Siegburg/Bonn,S 32048,regional,Düren → Siegburg/Bonn,4,0,0
+2026-12-21,00:12,0,Mo,8000068,Darmstadt Hbf,IC 60409,fern,Zürich HB → Berlin-Lichtenberg,5,0,0
+2026-12-21,00:12,0,Mo,8000085,Düsseldorf Hbf,VIA 89902,regional,Dortmund Hbf → Düsseldorf Hbf,19,0,0
+2026-12-21,00:12,0,Mo,8000107,Freiburg(Breisgau) Hbf,RB 17141,regional,Riegel-Malterdingen → Basel Bad Bf,6,0,0
+2026-12-21,00:12,0,Mo,8000207,Köln Hbf,RB 10438,regional,Kall → Köln Messe/Deutz,0,0,0
+2026-12-21,00:12,0,Mo,8000207,Köln Hbf,RE 10939,regional,Aachen Hbf → Köln Messe/Deutz,0,0,0
+2026-12-21,00:12,0,Mo,8000240,Mainz Hbf,HLB 52934,regional,Darmstadt Hbf → Wiesbaden Hbf,29,0,1
+2026-12-21,00:12,0,Mo,8000240,Mainz Hbf,HLB 98733,regional,Darmstadt Hbf → Wiesbaden Hbf,27,0,1
+2026-12-21,00:12,0,Mo,8000244,Mannheim Hbf,S 38536,regional,Bensheim → Worms Hbf,3,0,0
+2026-12-21,00:13,0,Mo,8000044,Bonn Hbf,IC 60403,fern,Amsterdam Centraal → Zürich HB,94,0,1
+2026-12-21,00:13,0,Mo,8000044,Bonn Hbf,NJ 403,fern,Amsterdam Centraal → Zürich HB,94,0,1
+2026-12-21,00:13,0,Mo,8000105,Frankfurt(Main)Hbf,S 35283,regional,Frankfurt-Höchst → Frankfurt(Main)Hbf,0,0,0
+2026-12-21,00:13,0,Mo,8000207,Köln Hbf,S 33157,regional,Bergisch Gladbach → Düsseldorf Hbf,0,0,0
+2026-12-21,00:13,0,Mo,8000284,Nürnberg Hbf,S 39493,regional,Ansbach → Nürnberg Hbf,-1,0,0
+2026-12-21,00:14,0,Mo,8000085,Düsseldorf Hbf,Bus 2228,regional,Wuppertal Hbf → Düsseldorf Hbf,0,0,0
+2026-12-21,00:14,0,Mo,8000105,Frankfurt(Main)Hbf,ICE 1277,fern,Hamburg Hbf → Frankfurt(Main)Hbf,0,0,0
+2026-12-21,00:14,0,Mo,8000105,Frankfurt(Main)Hbf,S 35881,regional,Wiesbaden Hbf → Frankfurt(Main)Hbf,5,0,0
+2026-12-21,00:14,0,Mo,8000150,Hanau Hbf,RE 4636,regional,Würzburg Hbf → Frankfurt(Main)Hbf,4,0,0
+2026-12-21,00:14,0,Mo,8000207,Köln Hbf,ICE 852,fern,Berlin Ostbahnhof → Köln Hbf,41,0,1
+2026-12-21,00:14,0,Mo,8000244,Mannheim Hbf,S 38663,regional,Mainz Hbf → Mannheim Hbf,8,0,0
+2026-12-21,00:14,0,Mo,8000284,Nürnberg Hbf,RB 59106,regional,München Hbf → Nürnberg Hbf,-1,0,0
+2026-12-21,00:15,0,Mo,8000150,Hanau Hbf,S 35979,regional,Wiesbaden Hbf → Hanau Hbf,0,0,0
+2026-12-21,00:15,0,Mo,8000274,Neuss Hbf,R 77127,regional,Kaarster See → Düsseldorf Hbf,28,0,1
+2026-12-21,00:15,0,Mo,8000284,Nürnberg Hbf,S 39390,regional,Neumarkt(Oberpf) → Nürnberg Hbf,0,0,0
+2026-12-21,00:16,0,Mo,8000207,Köln Hbf,S 33156,regional,Düsseldorf Flughafen Terminal → Bergisch Gladbach,10,0,0
+2026-12-21,00:16,0,Mo,8000284,Nürnberg Hbf,RE 3488,regional,Neustadt(Waldnaab) → Nürnberg Hbf,-1,0,0
+2026-12-21,00:16,0,Mo,8000284,Nürnberg Hbf,RE 3588,regional,Schwandorf → Nürnberg Hbf,-1,0,0
+2026-12-21,00:16,0,Mo,8005556,Siegburg/Bonn,ICE 522,fern,München Hbf → Köln Hbf,37,0,1
+2026-12-21,00:17,0,Mo,8000191,Karlsruhe Hbf,S 38377,regional,Schifferstadt → Karlsruhe Hbf,0,0,0
+2026-12-21,00:17,0,Mo,8000260,Würzburg Hbf,ARV 57342,regional,Ansbach → Würzburg Hbf,1,0,0
+2026-12-21,00:17,0,Mo,8000260,Würzburg Hbf,RB 58272,regional,Bamberg → Würzburg Hbf,0,0,0
+2026-12-21,00:18,0,Mo,8000085,Düsseldorf Hbf,NX 26440,regional,Dortmund Hbf → Düsseldorf Hbf,8,0,0
+2026-12-21,00:18,0,Mo,8000107,Freiburg(Breisgau) Hbf,S 9744,regional,Villingen(Schwarzw) → Breisach,0,0,0
+2026-12-21,00:18,0,Mo,8000191,Karlsruhe Hbf,RB 15847,regional,Bühl(Baden) → Karlsruhe Hbf,-1,0,0
+2026-12-21,00:18,0,Mo,8000207,Köln Hbf,NX 17440,regional,Krefeld Hbf → Köln Messe/Deutz,1,0,0
+2026-12-21,00:18,0,Mo,8000284,Nürnberg Hbf,S 39221,regional,Bamberg → Lauf(links Pegnitz),0,0,0
+2026-12-21,00:19,0,Mo,8000240,Mainz Hbf,vlx 29589,regional,Bad Kreuznach → Mainz Hbf,9,0,0
+2026-12-21,00:19,0,Mo,8000284,Nürnberg Hbf,RE 4997,regional,Saalfeld(Saale) → Nürnberg Hbf,0,0,0
+2026-12-21,00:19,0,Mo,8000284,Nürnberg Hbf,S 39218,regional,Hartmannshof → Nürnberg Hbf,0,0,0
+2026-12-21,00:20,0,Mo,8000044,Bonn Hbf,S 31973,regional,Euskirchen → Bonn Hbf,0,0,0
+2026-12-21,00:20,0,Mo,8000085,Düsseldorf Hbf,NX 26841,regional,Aachen Hbf → Dortmund Hbf,0,0,0
+2026-12-21,00:21,0,Mo,8000085,Düsseldorf Hbf,S 33153,regional,Bergisch Gladbach → Düsseldorf Hbf,0,0,0
+2026-12-21,00:21,0,Mo,8000156,Heidelberg Hbf,RE 19257,regional,Mannheim Hbf → Heilbronn Hbf,2,0,0
+2026-12-21,00:21,0,Mo,8000206,Koblenz Hbf,RB 10839,regional,Mönchengladbach Hbf → Koblenz Hbf,0,0,0
+2026-12-21,00:21,0,Mo,8000207,Köln Hbf,NX 17382,regional,Bonn-Mehlem → Köln Messe/Deutz,3,0,0
+2026-12-21,00:21,0,Mo,8000244,Mannheim Hbf,RE 4589,regional,Frankfurt(Main)Hbf → Mannheim Hbf,-1,0,0
+2026-12-21,00:22,0,Mo,8000085,Düsseldorf Hbf,S 31843,regional,Mönchengladbach Hbf → Hagen Hbf,8,0,0
+2026-12-21,00:22,0,Mo,8000207,Köln Hbf,RB 10838,regional,Koblenz Hbf → Mönchengladbach Hbf,1,0,0
+2026-12-21,00:23,0,Mo,8000085,Düsseldorf Hbf,S 31194,regional,Dortmund Hbf → Solingen Hbf,-2,0,0
+2026-12-21,00:23,0,Mo,8000105,Frankfurt(Main)Hbf,ICE 79,fern,Hamburg Dammtor → Wiesbaden Hbf,2,0,0
+2026-12-21,00:23,0,Mo,8000207,Köln Hbf,RB 10582,regional,Köln Hansaring → Gummersbach,0,0,0
+2026-12-21,00:23,0,Mo,8000207,Köln Hbf,S 31644,regional,Essen Hbf → Köln-Nippes,4,0,0
+2026-12-21,00:24,0,Mo,8000274,Neuss Hbf,S 33160,regional,Düsseldorf Flughafen Terminal → Bergisch Gladbach,6,0,0
+2026-12-21,00:25,0,Mo,8000044,Bonn Hbf,TR 25447,regional,Köln/Bonn Flughafen → Koblenz Hbf,0,0,0
+2026-12-21,00:25,0,Mo,8000068,Darmstadt Hbf,RB 15341,regional,Frankfurt(Main)Hbf → Heidelberg Hbf,5,0,0
+2026-12-21,00:25,0,Mo,8000085,Düsseldorf Hbf,ICE 209,fern,Hamburg-Altona → Köln Hbf,6,0,0
+2026-12-21,00:25,0,Mo,8000105,Frankfurt(Main)Hbf,HLB 24639,regional,Gießen → Frankfurt(Main)Hbf,-2,0,0
+2026-12-21,00:25,0,Mo,8000260,Würzburg Hbf,RE 4635,regional,Frankfurt(Main)Hbf → Würzburg Hbf,12,0,0
+2026-12-21,00:26,0,Mo,8000068,Darmstadt Hbf,RB 15338,regional,Heidelberg Hbf → Frankfurt(Main)Hbf,9,0,0
+2026-12-21,00:26,0,Mo,8000105,Frankfurt(Main)Hbf,S 35583,regional,Friedrichsdorf(Taunus) → Frankfurt(Main)Hbf,4,0,0
+2026-12-21,00:26,0,Mo,8000150,Hanau Hbf,HLB 24391,regional,Rüsselsheim Opelwerk → Hanau Hbf,7,0,0
+2026-12-21,00:26,0,Mo,8000206,Koblenz Hbf,TR 25445,regional,Köln/Bonn Flughafen → Koblenz Hbf,24,0,1
+2026-12-21,00:26,0,Mo,8000260,Würzburg Hbf,RE 58238,regional,Nürnberg Hbf → Würzburg Hbf,1,0,0
+2026-12-21,00:26,0,Mo,8000274,Neuss Hbf,S 31840,regional,Hagen Hbf → Mönchengladbach Hbf,13,0,0
+2026-12-21,00:26,0,Mo,8001844,Erlangen,RE 4958,regional,Nürnberg Hbf → Bamberg,0,0,0
+2026-12-21,00:27,0,Mo,8000206,Koblenz Hbf,TR 25450,regional,Mainz Hbf → Remagen,0,0,0
+2026-12-21,00:28,0,Mo,8000025,Bamberg,RB 58279,regional,Würzburg Hbf → Bamberg,-1,0,0
+2026-12-21,00:28,0,Mo,8000085,Düsseldorf Hbf,S 31651,regional,Köln-Nippes → Essen Hbf,1,0,0
+2026-12-21,00:28,0,Mo,8000240,Mainz Hbf,S 35880,regional,Frankfurt(Main)Hbf → Wiesbaden Hbf,8,0,0
+2026-12-21,00:28,0,Mo,8000284,Nürnberg Hbf,S 39687,regional,Roth → Nürnberg Hbf,1,0,0
+2026-12-21,00:28,0,Mo,8070003,Frankfurt(M) Flughafen Fernbf,NJ 40421,fern,Amsterdam Centraal → Wien Hbf,22,0,1
+2026-12-21,00:28,0,Mo,8070003,Frankfurt(M) Flughafen Fernbf,NJ 421,fern,Amsterdam Centraal → Innsbruck Hbf,22,0,1
+2026-12-21,00:29,0,Mo,8000206,Koblenz Hbf,ICE 552,fern,Berlin Ostbahnhof → Koblenz Hbf,-11,0,0
+2026-12-21,00:29,0,Mo,8000207,Köln Hbf,RB 10287,regional,Bedburg(Erft) → Köln Messe/Deutz,0,0,0
+2026-12-21,00:29,0,Mo,8000207,Köln Hbf,S 33283,regional,Siegburg/Bonn → Köln-Ehrenfeld,1,0,0
+2026-12-21,00:30,0,Mo,8000085,Düsseldorf Hbf,S 31648,regional,Essen Hbf → Köln-Nippes,0,0,0
+2026-12-21,00:30,0,Mo,8000207,Köln Hbf,S 33282,regional,Köln-Ehrenfeld → Siegburg/Bonn,0,0,0
+2026-12-21,00:30,0,Mo,8000240,Mainz Hbf,S 35885,regional,Wiesbaden Hbf → Frankfurt(Main)Hbf,7,0,0
+2026-12-21,00:30,0,Mo,8000244,Mannheim Hbf,S 38264,regional,Osterburken → Ludwigshafen(Rh)Hbf,5,0,0
+2026-12-21,00:30,0,Mo,8000244,Mannheim Hbf,S 38412,regional,Bruchsal → Ludwigshafen(Rh)Hbf,5,0,0
+2026-12-21,00:31,0,Mo,8000044,Bonn Hbf,TR 25448,regional,Koblenz Hbf → Köln/Bonn Flughafen,0,0,0
+2026-12-21,00:32,0,Mo,8000085,Düsseldorf Hbf,ICE 22,fern,Nürnberg Hbf → Dortmund Hbf,-1,0,0
+2026-12-21,00:32,0,Mo,8000191,Karlsruhe Hbf,AVG 85177,regional,Menzingen(Baden) → Karlsruhe Hbf,-1,0,0
+2026-12-21,00:32,0,Mo,8000191,Karlsruhe Hbf,ICE 677,fern,Berlin Hbf → Karlsruhe Hbf,12,0,0
+2026-12-21,00:32,0,Mo,8000207,Köln Hbf,ICE 522,fern,München Hbf → Köln Hbf,36,0,1
+2026-12-21,00:32,0,Mo,8000244,Mannheim Hbf,ICE 990,fern,München Hbf → Frankfurt(Main)Hbf,5,0,0
+2026-12-21,00:32,0,Mo,8000274,Neuss Hbf,S 33155,regional,Bergisch Gladbach → Düsseldorf Flughafen Terminal,1,0,0
+2026-12-21,00:32,0,Mo,8005556,Siegburg/Bonn,S 33280,regional,Köln-Ehrenfeld → Siegburg/Bonn,2,0,0
+2026-12-21,00:33,0,Mo,8000068,Darmstadt Hbf,S 36679,regional,Bad Vilbel → Darmstadt Hbf,3,0,0
+2026-12-21,00:33,0,Mo,8000105,Frankfurt(Main)Hbf,RE 4549,regional,Hanau Hbf → Frankfurt(Main)Hbf,1,0,0
+2026-12-21,00:33,0,Mo,8000156,Heidelberg Hbf,RB 15339,regional,Frankfurt(Main)Hbf → Heidelberg Hbf,1,0,0
+2026-12-21,00:33,0,Mo,8000274,Neuss Hbf,NX 89745,regional,Köln/Bonn Flughafen → Dortmund Hbf,2,0,0
+2026-12-21,00:34,0,Mo,8000207,Köln Hbf,ICE 842,fern,Berlin Ostbahnhof → Köln Hbf,41,0,1
+2026-12-21,00:35,0,Mo,8000085,Düsseldorf Hbf,R 77127,regional,Kaarster See → Düsseldorf Hbf,26,0,1
+2026-12-21,00:35,0,Mo,8000085,Düsseldorf Hbf,S 30101,regional,Solingen Hbf → Dortmund Hbf,1,0,0
+2026-12-21,00:35,0,Mo,8000207,Köln Hbf,RB 10843,regional,Mönchengladbach Hbf → Linz(Rhein),-1,0,0
+2026-12-21,00:36,0,Mo,8000085,Düsseldorf Hbf,S 33166,regional,Düsseldorf Flughafen Terminal → Düsseldorf Hbf,0,0,0
+2026-12-21,00:36,0,Mo,8000207,Köln Hbf,S 31655,regional,Köln-Nippes → Essen Hbf,0,0,0
+2026-12-21,00:36,0,Mo,8000284,Nürnberg Hbf,RE 3096,regional,Hof Hbf → Nürnberg Hbf,-1,0,0
+2026-12-21,00:37,0,Mo,8000068,Darmstadt Hbf,HLB 24539,regional,Wiesbaden Hbf → Darmstadt Hbf,5,0,0
+2026-12-21,00:37,0,Mo,8000156,Heidelberg Hbf,S 38265,regional,Bruchsal → Mosbach(Baden),1,0,0
+2026-12-21,00:37,0,Mo,8000156,Heidelberg Hbf,S 38383,regional,Schifferstadt → Karlsruhe Hbf,1,0,0
+2026-12-21,00:37,0,Mo,8000284,Nürnberg Hbf,S 39495,regional,Crailsheim → Nürnberg Hbf,0,0,0
+2026-12-21,00:38,0,Mo,8000085,Düsseldorf Hbf,NX 26840,regional,Hamm(Westf)Hbf → Düsseldorf Hbf,4,0,0
+2026-12-21,00:39,0,Mo,8000207,Köln Hbf,S 32057,regional,Bonn-Beuel → Aachen Hbf,2,0,0
+2026-12-21,00:40,0,Mo,8000207,Köln Hbf,S 32052,regional,Düren → Siegburg/Bonn,0,0,0
+2026-12-21,00:40,0,Mo,8070003,Frankfurt(M) Flughafen Fernbf,ICE 79,fern,Hamburg Dammtor → Wiesbaden Hbf,12,1,1
+2026-12-21,00:41,0,Mo,8000274,Neuss Hbf,R 77291,regional,Düsseldorf Hbf → Kaarster See,0,0,0
+2026-12-21,00:42,0,Mo,8000105,Frankfurt(Main)Hbf,ICE 697,fern,Berlin Gesundbrunnen → Frankfurt(Main)Hbf,1,0,0
+2026-12-21,00:42,0,Mo,8000105,Frankfurt(Main)Hbf,S 35285,regional,Frankfurt-Höchst → Frankfurt(Main)Hbf,1,0,0
+2026-12-21,00:42,0,Mo,8000244,Mannheim Hbf,S 38533,regional,Heddesheim/Hirschberg → Mannheim Hbf,0,0,0
+2026-12-21,00:42,0,Mo,8000284,Nürnberg Hbf,ICE 1021,fern,Dortmund Hbf → Nürnberg Hbf,22,0,1
+2026-12-21,00:42,0,Mo,8000284,Nürnberg Hbf,ICE 2811,fern,Dortmund Hbf → Nürnberg Hbf,22,0,1
+2026-12-21,00:42,0,Mo,8000284,Nürnberg Hbf,ICE 2837,fern,Dortmund Hbf → Nürnberg Hbf,22,0,1
+2026-12-21,00:42,0,Mo,8000284,Nürnberg Hbf,NJ 40420,fern,Innsbruck Hbf → Hamburg-Altona,-7,0,0
+2026-12-21,00:42,0,Mo,8000284,Nürnberg Hbf,NJ 420,fern,Innsbruck Hbf → Amsterdam Centraal,-7,0,0
+2026-12-21,00:43,0,Mo,8000105,Frankfurt(Main)Hbf,S 35883,regional,Wiesbaden Hbf → Frankfurt(Main)Hbf,1,0,0
+2026-12-21,00:43,0,Mo,8000207,Köln Hbf,NX 26843,regional,Aachen Hbf → Hamm(Westf)Hbf,3,0,0
+2026-12-21,00:43,0,Mo,8000207,Köln Hbf,RB 10439,regional,Köln Messe/Deutz → Euskirchen,1,0,0
+2026-12-21,00:43,0,Mo,8000207,Köln Hbf,S 33159,regional,Bergisch Gladbach → Dormagen,3,0,0
+2026-12-21,00:44,0,Mo,8000085,Düsseldorf Hbf,Bus 2234,regional,Wuppertal Hbf → Düsseldorf Hbf,0,0,0
+2026-12-21,00:44,0,Mo,8000150,Hanau Hbf,S 35981,regional,Wiesbaden Hbf → Hanau Hbf,1,0,0
+2026-12-21,00:46,0,Mo,8000025,Bamberg,S 39216,regional,Lauf(links Pegnitz) → Bamberg,0,0,0
+2026-12-21,00:46,0,Mo,8000207,Köln Hbf,S 33158,regional,Düsseldorf Flughafen Terminal → Bergisch Gladbach,2,0,0
+2026-12-21,00:46,0,Mo,8000284,Nürnberg Hbf,S 39682,regional,Altdorf(b Nürnberg) → Nürnberg Hbf,-2,0,0
+2026-12-21,00:46,0,Mo,8000284,Nürnberg Hbf,ag 84114,regional,Regensburg Hbf → Nürnberg Hbf,4,0,0
+2026-12-21,00:47,0,Mo,8000085,Düsseldorf Hbf,NX 89745,regional,Köln/Bonn Flughafen → Dortmund Hbf,2,0,0
+2026-12-21,00:47,0,Mo,8000191,Karlsruhe Hbf,RB 15856,regional,Heilbronn Hbf → Karlsruhe Hbf,0,1,1
+2026-12-21,00:47,0,Mo,8000191,Karlsruhe Hbf,RE 15911,regional,Freudenstadt Hbf → Karlsruhe Hbf,-3,0,0
+2026-12-21,00:47,0,Mo,8000206,Koblenz Hbf,IC 60403,fern,Amsterdam Centraal → Zürich HB,99,0,1
+2026-12-21,00:47,0,Mo,8000206,Koblenz Hbf,NJ 403,fern,Amsterdam Centraal → Zürich HB,99,0,1
+2026-12-21,00:47,0,Mo,8000244,Mannheim Hbf,S 38901,regional,Groß-Rohrheim → Karlsruhe Hbf,10,0,0
+2026-12-21,00:48,0,Mo,8000105,Frankfurt(Main)Hbf,RB 15338,regional,Heidelberg Hbf → Frankfurt(Main)Hbf,10,0,0
+2026-12-21,00:48,0,Mo,8000105,Frankfurt(Main)Hbf,RE 4636,regional,Würzburg Hbf → Frankfurt(Main)Hbf,-1,0,0
+2026-12-21,00:48,0,Mo,8000191,Karlsruhe Hbf,S 38941,regional,Groß-Rohrheim → Karlsruhe Hbf,12,0,0
+2026-12-21,00:48,0,Mo,8000284,Nürnberg Hbf,S 39689,regional,Roth → Nürnberg Hbf,1,0,0
+2026-12-21,00:48,0,Mo,8005556,Siegburg/Bonn,ICE 510,fern,München Hbf → Köln Hbf,22,0,1
+2026-12-21,00:49,0,Mo,8000207,Köln Hbf,ICE 209,fern,Hamburg-Altona → Köln Hbf,4,0,0
+2026-12-21,00:50,0,Mo,8000107,Freiburg(Breisgau) Hbf,RE 17047,regional,Emmendingen → Freiburg(Breisgau) Hbf,0,0,0
+2026-12-21,00:50,0,Mo,8000284,Nürnberg Hbf,RE 4034,regional,München Hbf → Nürnberg Hbf,3,0,0
+2026-12-21,00:51,0,Mo,8000044,Bonn Hbf,NX 17386,regional,Bonn-Mehlem → Köln Hbf,-1,0,0
+2026-12-21,00:51,0,Mo,8000085,Düsseldorf Hbf,S 33155,regional,Bergisch Gladbach → Düsseldorf Flughafen Terminal,0,0,0
+2026-12-21,00:51,0,Mo,8000274,Neuss Hbf,VIA 56638,regional,Grevenbroich → Düsseldorf Hbf,3,0,0
+2026-12-21,00:52,0,Mo,8000025,Bamberg,RE 4958,regional,Nürnberg Hbf → Bamberg,0,0,0
+2026-12-21,00:53,0,Mo,8000085,Düsseldorf Hbf,S 31196,regional,Dortmund Hbf → Solingen Hbf,0,0,0
+2026-12-21,00:53,0,Mo,8000207,Köln Hbf,S 31646,regional,Essen Hbf → Köln-Nippes,-1,0,0
+2026-12-21,00:53,0,Mo,8000207,Köln Hbf,TR 28282,regional,Köln/Bonn Flughafen → Remagen,6,0,0
+2026-12-21,00:54,0,Mo,8000107,Freiburg(Breisgau) Hbf,RB 17198,regional,Basel Bad Bf → Freiburg(Breisgau) Hbf,2,0,0
+2026-12-21,00:54,0,Mo,8070003,Frankfurt(M) Flughafen Fernbf,ICE 619,fern,Hamburg-Altona → München Hbf,2,0,0
+2026-12-21,00:55,0,Mo,8000156,Heidelberg Hbf,S 38200,regional,Karlsruhe Hbf → Ludwigshafen(Rh)Hbf,1,0,0
+2026-12-21,00:55,0,Mo,8000206,Koblenz Hbf,ICE 2828,fern,Frankfurt(Main)Hbf → Hamburg-Altona,26,0,1
+2026-12-21,00:55,0,Mo,8000206,Koblenz Hbf,ICE 920,fern,Frankfurt(Main)Hbf → Hamburg-Altona,26,0,1
+2026-12-21,00:57,0,Mo,8000068,Darmstadt Hbf,BSV 75540,regional,Dieburg → Darmstadt Hbf,0,0,0
+2026-12-21,00:57,0,Mo,8000105,Frankfurt(Main)Hbf,S 35585,regional,Friedrichsdorf(Taunus) → Frankfurt(Main)Hbf,1,0,0
+2026-12-21,00:57,0,Mo,8000284,Nürnberg Hbf,NJ 40490,fern,Wien Hbf → Amsterdam Centraal,-10,0,0
+2026-12-21,00:57,0,Mo,8000284,Nürnberg Hbf,NJ 490,fern,Wien Hbf → Hamburg-Altona,-10,0,0
+2026-12-21,00:57,0,Mo,8000284,Nürnberg Hbf,NJ 492,fern,Wien Hbf → Nürnberg Hbf,-10,0,0
+2026-12-21,00:57,0,Mo,8000284,Nürnberg Hbf,S 39222,regional,Lauf(links Pegnitz) → Bamberg,1,0,0
+2026-12-21,00:58,0,Mo,8000085,Düsseldorf Hbf,S 31653,regional,Köln-Nippes → Düsseldorf Hbf,2,0,0
+2026-12-21,00:58,0,Mo,8000156,Heidelberg Hbf,S 38203,regional,Mannheim Hbf → Heidelberg Hbf,18,0,0
+2026-12-21,00:58,0,Mo,8000240,Mainz Hbf,ICE 79,fern,Hamburg Dammtor → Wiesbaden Hbf,13,1,1
+2026-12-21,00:58,0,Mo,8000240,Mainz Hbf,S 35896,regional,Frankfurt(Main)Hbf → Wiesbaden Hbf,8,0,0
+2026-12-21,00:59,0,Mo,8000207,Köln Hbf,S 33287,regional,Siegburg/Bonn → Köln-Ehrenfeld,0,0,0
+2026-12-21,00:59,0,Mo,8005556,Siegburg/Bonn,S 33282,regional,Köln-Ehrenfeld → Siegburg/Bonn,6,0,0
+2026-12-21,01:00,1,Mo,8000105,Frankfurt(Main)Hbf,RB 15287,regional,Limburg(Lahn) → Frankfurt(Main)Hbf,2,0,0
+2026-12-21,01:00,1,Mo,8000150,Hanau Hbf,RE 4639,regional,Frankfurt(Main)Hbf → Aschaffenburg Hbf,-1,0,0
+2026-12-21,01:01,1,Mo,8000240,Mainz Hbf,S 35887,regional,Wiesbaden Hbf → Hanau Hbf,2,0,0
+2026-12-21,01:01,1,Mo,8000284,Nürnberg Hbf,S 39225,regional,Erlangen → Hartmannshof,3,0,0
+2026-12-21,01:02,1,Mo,8000156,Heidelberg Hbf,IC 60470,fern,Zürich HB → Hamburg-Altona,-1,0,0
+2026-12-21,01:02,1,Mo,8000156,Heidelberg Hbf,NJ 470,fern,Zürich HB → Hamburg-Altona,-1,0,0
+2026-12-21,01:02,1,Mo,8000207,Köln Hbf,NX 89747,regional,Köln/Bonn Flughafen → Düsseldorf Hbf,0,0,0
+2026-12-21,01:02,1,Mo,8000207,Köln Hbf,TR 25448,regional,Koblenz Hbf → Köln/Bonn Flughafen,-1,0,0
+2026-12-21,01:02,1,Mo,8000274,Neuss Hbf,S 33157,regional,Bergisch Gladbach → Düsseldorf Hbf,0,0,0
+2026-12-21,01:03,1,Mo,8000068,Darmstadt Hbf,S 36681,regional,Bad Vilbel → Darmstadt Hbf,5,0,0
+2026-12-21,01:03,1,Mo,8000105,Frankfurt(Main)Hbf,RE 4175,regional,Kassel Hbf → Frankfurt(Main)Hbf,28,0,1
+2026-12-21,01:04,1,Mo,8000085,Düsseldorf Hbf,Bus 331661,regional,Düsseldorf Flughafen Terminal → Düsseldorf Hbf,0,0,0
+2026-12-21,01:04,1,Mo,8000085,Düsseldorf Hbf,VIA 56638,regional,Grevenbroich → Düsseldorf Hbf,5,0,0
+2026-12-21,01:04,1,Mo,8000105,Frankfurt(Main)Hbf,S 35786,regional,Riedstadt-Goddelau → Frankfurt(Main)Hbf,-1,0,0
+2026-12-21,01:04,1,Mo,8000207,Köln Hbf,ICE 510,fern,München Hbf → Köln Hbf,22,0,1
+2026-12-21,01:05,1,Mo,8000044,Bonn Hbf,NX 17383,regional,Köln Hbf → Bonn-Mehlem,0,0,0
+2026-12-21,01:05,1,Mo,8000085,Düsseldorf Hbf,NX 89742,regional,Minden(Westf) → Düsseldorf Hbf,0,0,0
+2026-12-21,01:05,1,Mo,8000207,Köln Hbf,NX 17385,regional,Wuppertal-Oberbarmen → Köln Hbf,4,0,0
+2026-12-21,01:05,1,Mo,8000284,Nürnberg Hbf,RB 59164,regional,München Hbf → Nürnberg Hbf,0,0,0
+2026-12-21,01:06,1,Mo,8000085,Düsseldorf Hbf,S 31842,regional,Hagen Hbf → Düsseldorf Hbf,4,0,0
+2026-12-21,01:07,1,Mo,8000105,Frankfurt(Main)Hbf,ICE 619,fern,Hamburg-Altona → München Hbf,3,0,0
+2026-12-21,01:07,1,Mo,8000284,Nürnberg Hbf,RB 58554,regional,Neuhaus(Pegnitz) → Nürnberg Hbf,0,0,0
+2026-12-21,01:09,1,Mo,8000207,Köln Hbf,S 32059,regional,Siegburg/Bonn → Sindorf,0,0,0
+2026-12-21,01:10,1,Mo,8000207,Köln Hbf,S 32054,regional,Sindorf → Siegburg/Bonn,0,0,0
+2026-12-21,01:11,1,Mo,8000105,Frankfurt(Main)Hbf,S 35287,regional,Frankfurt-Höchst → Frankfurt(Main)Hbf,6,0,0
+2026-12-21,01:11,1,Mo,8000274,Neuss Hbf,S 31845,regional,Mönchengladbach Hbf → Wuppertal-Oberbarmen,4,0,0
+2026-12-21,01:11,1,Mo,8000284,Nürnberg Hbf,ICE 906,fern,München Hbf → Berlin Gesundbrunnen,-2,0,0
+2026-12-21,01:11,1,Mo,8005556,Siegburg/Bonn,S 32052,regional,Düren → Siegburg/Bonn,1,0,0
+2026-12-21,01:12,1,Mo,8000191,Karlsruhe Hbf,AVG 85179,regional,Odenheim Bf → Karlsruhe Hbf,0,0,0
+2026-12-21,01:12,1,Mo,8000191,Karlsruhe Hbf,AVG 85279,regional,Menzingen(Baden) → Karlsruhe Hbf,0,0,0
+2026-12-21,01:12,1,Mo,8000260,Würzburg Hbf,ICE 1080,fern,München Hbf → Hamburg-Altona,-2,0,0
+2026-12-21,01:13,1,Mo,8000105,Frankfurt(Main)Hbf,ICE 990,fern,München Hbf → Frankfurt(Main)Hbf,3,0,0
+2026-12-21,01:13,1,Mo,8000207,Köln Hbf,S 33161,regional,Bergisch Gladbach → Dormagen,0,0,0
+2026-12-21,01:14,1,Mo,8000105,Frankfurt(Main)Hbf,S 35885,regional,Wiesbaden Hbf → Frankfurt(Main)Hbf,5,0,0
+2026-12-21,01:14,1,Mo,8000244,Mannheim Hbf,S 38200,regional,Karlsruhe Hbf → Ludwigshafen(Rh)Hbf,0,0,0
+2026-12-21,01:16,1,Mo,8000150,Hanau Hbf,S 35997,regional,Frankfurt(M) Flughafen Regionalbf → Hanau Hbf,2,0,0
+2026-12-21,01:16,1,Mo,8000207,Köln Hbf,S 33160,regional,Düsseldorf Flughafen Terminal → Bergisch Gladbach,0,0,0
+2026-12-21,01:16,1,Mo,8000244,Mannheim Hbf,S 38385,regional,Ludwigshafen(Rh)Hbf → Karlsruhe Hbf,9,0,0
+2026-12-21,01:16,1,Mo,8000284,Nürnberg Hbf,S 39392,regional,Neumarkt(Oberpf) → Nürnberg Hbf,0,0,0
+2026-12-21,01:17,1,Mo,8000284,Nürnberg Hbf,RE 3590,regional,Schwandorf → Nürnberg Hbf,0,0,0
+2026-12-21,01:18,1,Mo,8000191,Karlsruhe Hbf,RB 15849,regional,Bühl(Baden) → Karlsruhe Hbf,0,0,0
+2026-12-21,01:20,1,Mo,8000085,Düsseldorf Hbf,NX 26843,regional,Aachen Hbf → Hamm(Westf)Hbf,0,0,0
+2026-12-21,01:20,1,Mo,8000191,Karlsruhe Hbf,ARV 19042,regional,Stuttgart Hbf → Karlsruhe Hbf,0,1,1
+2026-12-21,01:21,1,Mo,8000085,Düsseldorf Hbf,S 33157,regional,Bergisch Gladbach → Düsseldorf Hbf,0,0,0
+2026-12-21,01:21,1,Mo,8000207,Köln Hbf,NX 17386,regional,Bonn-Mehlem → Köln Hbf,-1,0,0
+2026-12-21,01:21,1,Mo,8000244,Mannheim Hbf,RE 4551,regional,Frankfurt(Main)Hbf → Mannheim Hbf,0,0,0
+2026-12-21,01:22,1,Mo,8000207,Köln Hbf,RB 10840,regional,Koblenz Hbf → Köln Hbf,2,0,0
+2026-12-21,01:23,1,Mo,8000085,Düsseldorf Hbf,S 31198,regional,Dortmund Hbf → Solingen Hbf,2,0,0
+2026-12-21,01:23,1,Mo,8000207,Köln Hbf,S 31648,regional,Essen Hbf → Köln-Nippes,0,0,0
+2026-12-21,01:23,1,Mo,8000244,Mannheim Hbf,S 38600,regional,Karlsruhe Hbf → Mannheim Hbf,0,0,0
+2026-12-21,01:24,1,Mo,8000085,Düsseldorf Hbf,RRB 21475,regional,Kleve → Düsseldorf Hbf,0,0,0
+2026-12-21,01:25,1,Mo,8000044,Bonn Hbf,TR 28282,regional,Köln/Bonn Flughafen → Remagen,7,0,0
+2026-12-21,01:27,1,Mo,8000105,Frankfurt(Main)Hbf,RE 4588,regional,Mannheim Hbf → Frankfurt(Main)Hbf,7,0,0
+2026-12-21,01:27,1,Mo,8000240,Mainz Hbf,S 35884,regional,Frankfurt(Main)Hbf → Wiesbaden Hbf,5,0,0
+2026-12-21,01:27,1,Mo,8001844,Erlangen,S 39222,regional,Lauf(links Pegnitz) → Bamberg,9,0,0
+2026-12-21,01:28,1,Mo,8000085,Düsseldorf Hbf,S 31655,regional,Köln-Nippes → Essen Hbf,-1,0,0
+2026-12-21,01:28,1,Mo,8000085,Düsseldorf Hbf,S 31845,regional,Mönchengladbach Hbf → Wuppertal-Oberbarmen,4,0,0
+2026-12-21,01:28,1,Mo,8000260,Würzburg Hbf,NJ 40491,fern,Hamburg-Altona → Innsbruck Hbf,59,0,1
+2026-12-21,01:28,1,Mo,8000260,Würzburg Hbf,NJ 491,fern,Hamburg-Altona → Wien Hbf,59,0,1
+2026-12-21,01:29,1,Mo,8000207,Köln Hbf,RB 10289,regional,Bedburg(Erft) → Köln Messe/Deutz,1,0,0
+2026-12-21,01:29,1,Mo,8000207,Köln Hbf,S 33289,regional,Siegburg/Bonn → Köln-Ehrenfeld,0,0,0
+2026-12-21,01:30,1,Mo,8000085,Düsseldorf Hbf,S 31650,regional,Essen Hbf → Köln-Nippes,0,0,0
+2026-12-21,01:30,1,Mo,8000206,Koblenz Hbf,TR 25447,regional,Köln/Bonn Flughafen → Koblenz Hbf,0,0,0
+2026-12-21,01:31,1,Mo,8000044,Bonn Hbf,TR 25400,regional,Remagen → Köln/Bonn Flughafen,0,0,0
+2026-12-21,01:31,1,Mo,8000191,Karlsruhe Hbf,S 38383,regional,Schifferstadt → Karlsruhe Hbf,0,0,0
+2026-12-21,01:32,1,Mo,8000156,Heidelberg Hbf,RB 15341,regional,Frankfurt(Main)Hbf → Heidelberg Hbf,1,0,0
+2026-12-21,01:33,1,Mo,8000274,Neuss Hbf,NX 89747,regional,Köln/Bonn Flughafen → Düsseldorf Hbf,0,0,0
+2026-12-21,01:34,1,Mo,8000068,Darmstadt Hbf,S 36683,regional,Bad Vilbel → Darmstadt Hbf,3,0,0
+2026-12-21,01:35,1,Mo,8000085,Düsseldorf Hbf,S 30103,regional,Solingen Hbf → Dortmund Hbf,-1,0,0
+2026-12-21,01:36,1,Mo,8000044,Bonn Hbf,ICE 2828,fern,Frankfurt(Main)Hbf → Hamburg-Altona,46,0,1
+2026-12-21,01:36,1,Mo,8000044,Bonn Hbf,ICE 920,fern,Frankfurt(Main)Hbf → Hamburg-Altona,46,0,1
+2026-12-21,01:36,1,Mo,8000085,Düsseldorf Hbf,S 33170,regional,Düsseldorf Flughafen Terminal → Düsseldorf Hbf,-1,0,0
+2026-12-21,01:36,1,Mo,8000207,Köln Hbf,S 31657,regional,Köln-Nippes → Düsseldorf Hbf,0,0,0
+2026-12-21,01:38,1,Mo,8000085,Düsseldorf Hbf,NX 26844,regional,Dortmund Hbf → Köln/Bonn Flughafen,-1,0,0
+2026-12-21,01:39,1,Mo,8000207,Köln Hbf,S 32061,regional,Bonn-Beuel → Aachen Hbf,3,0,0
+2026-12-21,01:39,1,Mo,8001844,Erlangen,ICE 906,fern,München Hbf → Berlin Gesundbrunnen,0,0,0
+2026-12-21,01:40,1,Mo,8000156,Heidelberg Hbf,S 38385,regional,Ludwigshafen(Rh)Hbf → Karlsruhe Hbf,2,0,0
+2026-12-21,01:40,1,Mo,8000207,Köln Hbf,S 32056,regional,Düren → Siegburg/Bonn,18,0,0
+2026-12-21,01:41,1,Mo,8005556,Siegburg/Bonn,S 32054,regional,Sindorf → Siegburg/Bonn,2,0,0
+2026-12-21,01:43,1,Mo,8000207,Köln Hbf,S 33165,regional,Bergisch Gladbach → Köln Hbf,3,0,0
+2026-12-21,01:47,1,Mo,8000085,Düsseldorf Hbf,NX 89747,regional,Köln/Bonn Flughafen → Düsseldorf Hbf,-1,0,0
+2026-12-21,01:48,1,Mo,8000156,Heidelberg Hbf,RE 16002,regional,Karlsruhe Hbf → Heidelberg Hbf,0,0,0
+2026-12-21,01:48,1,Mo,8000191,Karlsruhe Hbf,S 38901,regional,Groß-Rohrheim → Karlsruhe Hbf,1,0,0
+2026-12-21,01:51,1,Mo,8000150,Hanau Hbf,S 35985,regional,Frankfurt(M) Flughafen Regionalbf → Hanau Hbf,0,0,0
+2026-12-21,01:53,1,Mo,8000207,Köln Hbf,TR 25403,regional,Köln/Bonn Flughafen → Remagen,0,0,0
+2026-12-21,01:53,1,Mo,8000244,Mannheim Hbf,IC 60402,fern,Zürich HB → Amsterdam Centraal,-1,0,0
+2026-12-21,01:53,1,Mo,8000244,Mannheim Hbf,NJ 402,fern,Zürich HB → Amsterdam Centraal,-1,0,0
+2026-12-21,01:54,1,Mo,8000068,Darmstadt Hbf,IC 60470,fern,Zürich HB → Hamburg-Altona,-10,0,0
+2026-12-21,01:54,1,Mo,8000068,Darmstadt Hbf,NJ 470,fern,Zürich HB → Hamburg-Altona,-10,0,0
+2026-12-21,01:54,1,Mo,8000191,Karlsruhe Hbf,Bus 158561,regional,Heilbronn Hbf → Karlsruhe Hbf,0,0,0
+2026-12-21,01:59,1,Mo,8000207,Köln Hbf,S 33291,regional,Siegburg/Bonn → Köln Hbf,2,0,0
+2026-12-21,02:00,2,Mo,8000025,Bamberg,ICE 906,fern,München Hbf → Berlin Gesundbrunnen,0,0,0
+2026-12-21,02:00,2,Mo,8000240,Mainz Hbf,S 35891,regional,Wiesbaden Hbf → Hanau Hbf,1,0,0
+2026-12-21,02:01,2,Mo,8000240,Mainz Hbf,S 35886,regional,Frankfurt(Main)Hbf → Wiesbaden Hbf,3,0,0
+2026-12-21,02:01,2,Mo,8000244,Mannheim Hbf,ICE 619,fern,Hamburg-Altona → München Hbf,0,0,0
+2026-12-21,02:02,2,Mo,8000207,Köln Hbf,TR 25400,regional,Remagen → Köln/Bonn Flughafen,-1,0,0
+2026-12-21,02:03,2,Mo,8000068,Darmstadt Hbf,S 36685,regional,Bad Vilbel → Darmstadt Hbf,5,0,0
+2026-12-21,02:04,2,Mo,8000085,Düsseldorf Hbf,Bus 331701,regional,Düsseldorf Flughafen Terminal → Düsseldorf Hbf,0,0,0
+2026-12-21,02:05,2,Mo,8000085,Düsseldorf Hbf,NX 89744,regional,Dortmund Hbf → Düsseldorf Hbf,12,0,0
+2026-12-21,02:06,2,Mo,8000025,Bamberg,S 39222,regional,Lauf(links Pegnitz) → Bamberg,-1,0,0
+2026-12-21,02:09,2,Mo,8000207,Köln Hbf,S 32063,regional,Siegburg/Bonn → Sindorf,0,0,0
+2026-12-21,02:10,2,Mo,8000207,Köln Hbf,S 32058,regional,Sindorf → Siegburg/Bonn,0,0,0
+2026-12-21,02:11,2,Mo,8000207,Köln Hbf,NX 26844,regional,Dortmund Hbf → Köln/Bonn Flughafen,0,0,0
+2026-12-21,02:11,2,Mo,8005556,Siegburg/Bonn,S 32056,regional,Düren → Siegburg/Bonn,17,0,0
+2026-12-21,02:12,2,Mo,8000260,Würzburg Hbf,NJ 40421,fern,Amsterdam Centraal → Wien Hbf,11,0,0
+2026-12-21,02:12,2,Mo,8000260,Würzburg Hbf,NJ 421,fern,Amsterdam Centraal → Innsbruck Hbf,11,0,0
+2026-12-21,02:13,2,Mo,8000207,Köln Hbf,S 33167,regional,Bergisch Gladbach → Köln Hbf,0,0,0
+2026-12-21,02:14,2,Mo,8000105,Frankfurt(Main)Hbf,ICE 699,fern,Berlin Gesundbrunnen → München Hbf,-1,0,0
+2026-12-21,02:16,2,Mo,8000207,Köln Hbf,S 33162,regional,Dormagen → Köln Hbf,0,0,0
+2026-12-21,02:17,2,Mo,8000156,Heidelberg Hbf,ICE 619,fern,Hamburg-Altona → München Hbf,-1,0,0
+2026-12-21,02:18,2,Mo,8000191,Karlsruhe Hbf,RB 15851,regional,Bühl(Baden) → Karlsruhe Hbf,1,0,0
+2026-12-21,02:19,2,Mo,8000150,Hanau Hbf,S 35887,regional,Wiesbaden Hbf → Hanau Hbf,0,0,0
+2026-12-21,02:23,2,Mo,8000085,Düsseldorf Hbf,S 30100,regional,Dortmund Hbf → Solingen Hbf,2,0,0
+2026-12-21,02:23,2,Mo,8000207,Köln Hbf,S 31650,regional,Essen Hbf → Köln-Nippes,0,0,0
+2026-12-21,02:25,2,Mo,8000044,Bonn Hbf,TR 25403,regional,Köln/Bonn Flughafen → Remagen,1,0,0
+2026-12-21,02:28,2,Mo,8000085,Düsseldorf Hbf,S 31657,regional,Köln-Nippes → Düsseldorf Hbf,1,0,0
+2026-12-21,02:28,2,Mo,8000191,Karlsruhe Hbf,S 38385,regional,Ludwigshafen(Rh)Hbf → Karlsruhe Hbf,0,0,0
+2026-12-21,02:29,2,Mo,8000260,Würzburg Hbf,NJ 40490,fern,Wien Hbf → Amsterdam Centraal,3,0,0
+2026-12-21,02:29,2,Mo,8000260,Würzburg Hbf,NJ 420,fern,Innsbruck Hbf → Amsterdam Centraal,3,0,0
