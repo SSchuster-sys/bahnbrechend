@@ -1,0 +1,2 @@
+date,eva,station,stop_id,train,category,type,origin,destination,planned,actual,delay,cancelled,last_seen
+2026-12-31,8000284,Nürnberg Hbf,20261230-1d71f61a-f78d-3620-8c16-ff428e327f63,ICE 494,ICE,fern,Wien Hbf,Nürnberg Hbf,2026-12-31T00:00,2026-12-30T23:57,-3,0,2026-12-30T23:28
